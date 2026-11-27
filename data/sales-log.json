@@ -1478,5 +1478,19 @@
     "unitCost": 40000,
     "invoice": 3787,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-11-27T00:35:48.231Z",
+    "slug": "fuera-de-catalogo",
+    "name": "JUEGO DE TRINQUETES OPTIMUS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 25000,
+    "total": 25000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "unitCost": 15000
   }
 ]
