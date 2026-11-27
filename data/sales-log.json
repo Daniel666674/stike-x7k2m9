@@ -1462,5 +1462,21 @@
     "total": 384000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-27T00:35:02.282Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CAMISETA NEGRA PRIMITIVE MONSTER TALLA L",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 50000,
+    "total": 50000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "unitCost": 40000,
+    "invoice": 3787,
+    "payment": "Efectivo"
   }
 ]
