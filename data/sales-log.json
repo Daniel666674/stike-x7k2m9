@@ -1676,5 +1676,19 @@
     "source": "tienda",
     "offCatalog": true,
     "unitCost": 55000
+  },
+  {
+    "ts": "2026-11-30T20:08:32.307Z",
+    "slug": "fuera-de-catalogo",
+    "name": "NUD PEG",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 3000,
+    "total": 3000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "unitCost": 500
   }
 ]
