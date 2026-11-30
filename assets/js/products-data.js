@@ -2145,7 +2145,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 230000,
     "promo": false,
-    "units": 1,
+    "units": 0,
     "imgs": [
       "assets/img/products/plato-shadow-sabotage-negro-25t-1.jpg"
     ],
