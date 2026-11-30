@@ -2266,5 +2266,17 @@
     "source": "tienda",
     "offCatalog": true,
     "unitCost": 30000
+  },
+  {
+    "ts": "2026-11-30T21:09:51.889Z",
+    "slug": "grips-cult-vans-morado",
+    "name": "Grips Cult x Vans Morado",
+    "size": null,
+    "color": "Negro",
+    "qty": 1,
+    "unitPrice": 55000,
+    "total": 55000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
