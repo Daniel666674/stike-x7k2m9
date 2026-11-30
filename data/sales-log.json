@@ -1626,5 +1626,17 @@
     "total": 230000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T20:04:48.800Z",
+    "slug": "pesquero-decaye",
+    "name": "Pesquero Decaye",
+    "size": null,
+    "color": "Negro",
+    "qty": 1,
+    "unitPrice": 70000,
+    "total": 70000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
