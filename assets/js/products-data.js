@@ -2308,7 +2308,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 20000,
     "promo": false,
-    "units": 7,
+    "units": 6,
     "imgs": [
       "assets/img/products/grips-ontrail-yeti-1.jpg",
       "assets/img/products/grips-ontrail-yeti-2.jpg",
