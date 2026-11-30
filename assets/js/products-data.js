@@ -4806,7 +4806,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 12000,
     "promo": false,
-    "units": 5,
+    "units": 3,
     "imgs": [
       "assets/img/products/neumatico-kenda-negro-1.jpg",
       "assets/img/products/neumatico-kenda-negro-2.jpg"
