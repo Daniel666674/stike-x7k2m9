@@ -5216,7 +5216,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 130000,
     "promo": false,
-    "units": 3,
+    "units": 2,
     "imgs": [
       "assets/img/products/silla-trueno-negra-1.jpg",
       "assets/img/products/silla-trueno-negra-2.jpg"
