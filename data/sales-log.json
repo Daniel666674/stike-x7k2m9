@@ -2394,5 +2394,17 @@
     "total": 153000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T21:18:45.947Z",
+    "slug": "cajas-frente-integrados-odyssey",
+    "name": "CAJAS FRENTE INTEGRADOS ODYSSEY",
+    "size": null,
+    "color": "Cromado",
+    "qty": 1,
+    "unitPrice": 108000,
+    "total": 108000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
