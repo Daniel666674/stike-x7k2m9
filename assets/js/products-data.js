@@ -8236,7 +8236,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "Cromado",
-        "u": 2
+        "u": 1
       }
     ],
     "combos": null,
