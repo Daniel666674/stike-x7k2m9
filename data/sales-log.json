@@ -2098,5 +2098,19 @@
     "total": 160000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T21:02:50.583Z",
+    "slug": "fuera-de-catalogo",
+    "name": "SILLA VANS OLD SKOOL",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 190000,
+    "total": 190000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "unitCost": 152000
   }
 ]
