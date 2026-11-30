@@ -3259,7 +3259,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 130000,
     "promo": false,
-    "units": 1,
+    "units": 0,
     "imgs": [
       "assets/img/products/caja-de-centro-demolition-bearing-kits-1024mm-negra-1.jpg"
     ],
