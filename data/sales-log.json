@@ -1874,5 +1874,17 @@
     "total": 900000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T20:40:43.912Z",
+    "slug": "silla-pivotal-fiend-reynolds-kevlar-negra",
+    "name": "Silla Pivotal Fiend Reynolds Kevlar Negra",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 180000,
+    "total": 180000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
