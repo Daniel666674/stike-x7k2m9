@@ -2212,5 +2212,17 @@
     "source": "tienda",
     "offCatalog": true,
     "unitCost": 24050
+  },
+  {
+    "ts": "2026-11-30T21:07:17.657Z",
+    "slug": "marco-fate-namaste-v2",
+    "name": "Marco Fate Namaste V2",
+    "size": "20.75",
+    "color": null,
+    "qty": 1,
+    "unitPrice": 1040000,
+    "total": 1040000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
