@@ -441,7 +441,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "Negro",
-        "u": 1
+        "u": 0
       }
     ],
     "imgs": [
