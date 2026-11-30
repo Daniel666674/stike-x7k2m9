@@ -1776,5 +1776,17 @@
     "total": 120000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T20:19:10.389Z",
+    "slug": "chaqueta-inspirada-oakley",
+    "name": "CHAQUETA INSPIRADA OAKLEY",
+    "size": "L",
+    "color": "Azul",
+    "qty": 1,
+    "unitPrice": 120000,
+    "total": 120000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
