@@ -2406,5 +2406,17 @@
     "total": 108000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T21:19:12.653Z",
+    "slug": "peg-fate",
+    "name": "PEG FATE",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 64000,
+    "total": 64000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
