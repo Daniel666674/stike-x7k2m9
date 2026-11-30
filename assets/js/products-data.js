@@ -9451,7 +9451,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 50000,
     "promo": false,
-    "units": 9,
+    "units": 8,
     "combos": null,
     "imgs": [
       "assets/img/products/51afe988-30a9-4bc8-ae26-c9b9bf11b4a5.jpg",
