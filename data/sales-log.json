@@ -2484,5 +2484,17 @@
     "total": 295000,
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T23:39:02.538Z",
+    "slug": "pedales-fiend-reynolds-blancos",
+    "name": "Pedales Fiend Reynolds Blancos",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 85000,
+    "total": 85000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda"
   }
 ]
