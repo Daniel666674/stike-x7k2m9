@@ -2330,5 +2330,17 @@
     "total": 80000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T21:15:22.094Z",
+    "slug": "chaqueta-rompe-vientos-fox",
+    "name": "CHAQUETA ROMPE VIENTOS INSPIRADA FOX",
+    "size": "L",
+    "color": null,
+    "qty": 1,
+    "unitPrice": 120000,
+    "total": 120000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
