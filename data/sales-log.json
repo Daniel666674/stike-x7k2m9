@@ -2162,5 +2162,17 @@
     "source": "tienda",
     "offCatalog": true,
     "unitCost": 56700
+  },
+  {
+    "ts": "2026-11-30T21:04:39.976Z",
+    "slug": "silla-trueno-negra",
+    "name": "Silla Trueno Negra",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 117000,
+    "total": 117000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
