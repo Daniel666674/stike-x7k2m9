@@ -9325,7 +9325,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "Cromado",
-        "u": 1,
+        "u": 0,
         "price": 190000
       }
     ],
