@@ -1614,5 +1614,17 @@
     "source": "tienda",
     "offCatalog": true,
     "unitCost": 25000
+  },
+  {
+    "ts": "2026-11-30T20:03:46.879Z",
+    "slug": "plato-shadow-sabotage-negro-25t",
+    "name": "PLATO SHADOW SABOTAGE SUPREME",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 230000,
+    "total": 230000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
