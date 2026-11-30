@@ -1838,5 +1838,17 @@
     "total": 85000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T20:36:54.708Z",
+    "slug": "grips-stranger-piston",
+    "name": "Grips Stranger Piston",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 45000,
+    "total": 45000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
