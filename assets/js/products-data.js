@@ -5075,7 +5075,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "Azul",
-        "u": 1
+        "u": 0
       },
       {
         "v": "Morado",
