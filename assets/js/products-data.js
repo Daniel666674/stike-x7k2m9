@@ -1477,7 +1477,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 700000,
     "promo": true,
-    "units": 1,
+    "units": 0,
     "imgs": [
       "assets/img/products/bielas-demolition-markit-165mm-1.jpg",
       "assets/img/products/bielas-demolition-markit-165mm-2.jpg"
