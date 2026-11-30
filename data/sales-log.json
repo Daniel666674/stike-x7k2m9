@@ -2432,5 +2432,17 @@
     "source": "tienda",
     "offCatalog": true,
     "unitCost": 30000
+  },
+  {
+    "ts": "2026-11-30T21:20:01.197Z",
+    "slug": "pedales-rant-trill",
+    "name": "Pedales Rant Trill",
+    "size": null,
+    "color": "Azul",
+    "qty": 1,
+    "unitPrice": 73000,
+    "total": 73000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
