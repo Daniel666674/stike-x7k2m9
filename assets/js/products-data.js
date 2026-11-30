@@ -2520,7 +2520,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 50000,
     "promo": false,
-    "units": 52,
+    "units": 51,
     "imgs": [
       "assets/img/products/caja-frente-gw-1.jpg"
     ],
