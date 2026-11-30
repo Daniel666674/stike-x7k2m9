@@ -2148,5 +2148,19 @@
     "total": 120000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T21:04:18.006Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CASCO ONTRAIL NEGRO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 63000,
+    "total": 63000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "unitCost": 56700
   }
 ]
