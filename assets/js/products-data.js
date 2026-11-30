@@ -7876,14 +7876,14 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "L",
-        "u": 1
+        "u": 0
       }
     ],
     "sizeLabel": "Largo",
     "colors": [
       {
         "v": "Azul",
-        "u": 2
+        "u": 1
       }
     ],
     "combos": [
@@ -7895,7 +7895,7 @@ window.STIKE_PRODUCTS = [
       {
         "s": "L",
         "c": "Azul",
-        "u": 1
+        "u": 0
       }
     ],
     "imgs": [
