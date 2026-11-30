@@ -2224,5 +2224,19 @@
     "total": 1040000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T21:08:16.312Z",
+    "slug": "fuera-de-catalogo",
+    "name": "TENIS NUCLEO BOTA NEGRO GOMA 39",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 153000,
+    "total": 153000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "unitCost": 119000
   }
 ]
