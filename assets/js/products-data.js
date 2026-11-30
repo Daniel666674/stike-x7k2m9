@@ -9048,7 +9048,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "L",
-        "u": 2
+        "u": 1
       },
       {
         "v": "XL",
