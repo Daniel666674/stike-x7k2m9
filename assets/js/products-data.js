@@ -6705,7 +6705,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "39",
-        "u": 3
+        "u": 2
       },
       {
         "v": "40",
@@ -6724,7 +6724,7 @@ window.STIKE_PRODUCTS = [
     "colors": [
       {
         "v": "Negro",
-        "u": 5
+        "u": 4
       },
       {
         "v": "Verde Oliva",
@@ -6745,7 +6745,7 @@ window.STIKE_PRODUCTS = [
       {
         "s": "39",
         "c": "Negro",
-        "u": 3
+        "u": 2
       },
       {
         "s": "41",
