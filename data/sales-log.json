@@ -2444,5 +2444,19 @@
     "total": 73000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T21:20:36.687Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GRIPS ONTRAIL AZULES",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 16000,
+    "total": 16000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "unitCost": 8000
   }
 ]
