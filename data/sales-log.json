@@ -1702,5 +1702,19 @@
     "total": 80000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T20:10:08.386Z",
+    "slug": "fuera-de-catalogo",
+    "name": "MANILAR DE FRENO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 25000,
+    "total": 25000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "unitCost": 15000
   }
 ]
