@@ -2532,5 +2532,18 @@
     "total": 80000,
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T23:44:44.834Z",
+    "slug": "fuera-de-catalogo",
+    "name": "MANZANA DELANTERA GW",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 20000,
+    "total": 20000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
