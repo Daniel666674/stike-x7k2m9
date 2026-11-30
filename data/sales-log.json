@@ -1886,5 +1886,19 @@
     "total": 180000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T20:41:29.557Z",
+    "slug": "fuera-de-catalogo",
+    "name": "PEDALES DEMOLITION NEGROS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 94000,
+    "total": 94000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "unitCost": 75200
   }
 ]
