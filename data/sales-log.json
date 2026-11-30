@@ -1800,5 +1800,19 @@
     "total": 12000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T20:34:40.586Z",
+    "slug": "neumatico-kenda-negro",
+    "name": "Neumático Kenda Negro",
+    "size": null,
+    "color": null,
+    "qty": 4,
+    "unitPrice": 9000,
+    "total": 36000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "invoice": 3789,
+    "payment": "Efectivo"
   }
 ]
