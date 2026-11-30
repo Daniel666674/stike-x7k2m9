@@ -2050,5 +2050,17 @@
     "total": 45000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T20:59:07.572Z",
+    "slug": "tenedor-fiend-invest-v2-26mm",
+    "name": "Tenedor Fiend Invest V2 26mm",
+    "size": null,
+    "color": "Negro",
+    "qty": 1,
+    "unitPrice": 552500,
+    "total": 552500,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
