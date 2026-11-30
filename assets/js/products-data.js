@@ -3234,7 +3234,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "1022mm",
-        "u": 2,
+        "u": 1,
         "price": 120000
       }
     ],
