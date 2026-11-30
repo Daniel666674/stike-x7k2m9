@@ -1532,5 +1532,19 @@
     "total": 130000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T19:56:22.876Z",
+    "slug": "fuera-de-catalogo",
+    "name": "TENIS NUCLEO NEGRO GRIS HIBRYD 40",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 170000,
+    "total": 170000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "unitCost": 119000
   }
 ]
