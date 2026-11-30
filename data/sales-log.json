@@ -1662,5 +1662,19 @@
     "total": 1850000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T20:08:01.547Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GORRA HELIO PANA CAFE",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 70000,
+    "total": 70000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "unitCost": 55000
   }
 ]
