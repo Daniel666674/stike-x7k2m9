@@ -2086,5 +2086,17 @@
     "total": 10800,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T21:00:57.559Z",
+    "slug": "tenis-fade-hatelow-2",
+    "name": "Tenis Fade Hatelow 2",
+    "size": "39",
+    "color": "Negro",
+    "qty": 1,
+    "unitPrice": 160000,
+    "total": 160000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
