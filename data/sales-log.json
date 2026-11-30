@@ -2252,5 +2252,19 @@
     "source": "tienda",
     "offCatalog": true,
     "unitCost": 70000
+  },
+  {
+    "ts": "2026-11-30T21:09:24.401Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GORRA FATE",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 56000,
+    "total": 56000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "unitCost": 30000
   }
 ]
