@@ -2418,5 +2418,19 @@
     "total": 64000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T21:19:43.123Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CAMISETA STIKE",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 50000,
+    "total": 50000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "unitCost": 30000
   }
 ]
