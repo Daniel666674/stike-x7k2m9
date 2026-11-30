@@ -2288,7 +2288,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 45000,
     "promo": false,
-    "units": 5,
+    "units": 4,
     "imgs": [
       "assets/img/products/grips-stranger-piston-1.jpg"
     ],
