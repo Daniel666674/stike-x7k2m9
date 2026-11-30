@@ -2012,5 +2012,17 @@
     "source": "tienda",
     "offCatalog": true,
     "unitCost": 25000
+  },
+  {
+    "ts": "2026-11-30T20:50:45.802Z",
+    "slug": "grips-ontrail-yeti",
+    "name": "Grips Ontrail Yeti",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 16000,
+    "total": 16000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
