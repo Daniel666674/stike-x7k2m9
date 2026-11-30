@@ -2174,5 +2174,17 @@
     "total": 117000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T21:05:08.921Z",
+    "slug": "poste-pivotal-gw-extralargo-negro",
+    "name": "Poste Pivotal GW Extralargo Negro Recto",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 40500,
+    "total": 40500,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
