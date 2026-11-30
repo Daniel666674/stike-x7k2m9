@@ -3496,7 +3496,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 45000,
     "promo": false,
-    "units": 8,
+    "units": 7,
     "imgs": [
       "assets/img/products/poste-pivotal-gw-extralargo-negro-1.jpg",
       "assets/img/products/poste-pivotal-gw-extralargo-negro-2.jpg",
