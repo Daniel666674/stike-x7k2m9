@@ -1069,7 +1069,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 180000,
     "promo": false,
-    "units": 4,
+    "units": 3,
     "imgs": [
       "assets/img/products/silla-pivotal-fiend-reynolds-kevlar-negra-1.jpg"
     ],
