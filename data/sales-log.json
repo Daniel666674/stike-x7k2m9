@@ -2238,5 +2238,19 @@
     "source": "tienda",
     "offCatalog": true,
     "unitCost": 119000
+  },
+  {
+    "ts": "2026-11-30T21:08:51.424Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CHAQUETA VANS TALLA M",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 108000,
+    "total": 108000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "unitCost": 70000
   }
 ]
