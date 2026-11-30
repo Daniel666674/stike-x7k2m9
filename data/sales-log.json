@@ -1638,5 +1638,17 @@
     "total": 70000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T20:05:34.827Z",
+    "slug": "coraza-cult-fast-and-loose",
+    "name": "CORAZA CULT FAST AND LOOSE",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 150000,
+    "total": 150000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
