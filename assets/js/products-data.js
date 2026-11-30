@@ -1168,7 +1168,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "20.75",
-        "u": 1
+        "u": 0
       }
     ],
     "sizeLabel": "Medida",
@@ -1183,7 +1183,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "Púrpura intenso",
-        "u": 1
+        "u": 0
       }
     ],
     "combos": [
@@ -1215,7 +1215,7 @@ window.STIKE_PRODUCTS = [
       {
         "s": "20.75",
         "c": "Púrpura intenso",
-        "u": 1
+        "u": 0
       }
     ],
     "imgs": [
