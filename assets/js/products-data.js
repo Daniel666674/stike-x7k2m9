@@ -4130,7 +4130,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "L",
-        "u": 1
+        "u": 0
       }
     ],
     "imgs": [
