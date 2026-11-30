@@ -643,7 +643,7 @@ window.STIKE_PRODUCTS = [
     "colors": [
       {
         "v": "Dorado",
-        "u": 1
+        "u": 0
       },
       {
         "v": "Cromado",
