@@ -1960,5 +1960,19 @@
     "total": 50000,
     "admin": "jparra375@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-11-30T20:47:27.682Z",
+    "slug": "fuera-de-catalogo",
+    "name": "MARCO MUTANTY FALCON DE SEGUNDA",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 550000,
+    "total": 550000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "unitCost": 450000
   }
 ]
