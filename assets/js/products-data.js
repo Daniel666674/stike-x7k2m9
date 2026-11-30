@@ -3859,7 +3859,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "XL",
-        "u": 1
+        "u": 0
       }
     ],
     "imgs": [
