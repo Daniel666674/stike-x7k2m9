@@ -1520,5 +1520,17 @@
     "source": "tienda",
     "invoice": 3788,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-11-30T19:55:26.034Z",
+    "slug": "caja-de-centro-demolition-bearing-kits-1024mm-negra",
+    "name": "Caja de Centro Demolition Bearing Kits 1024mm Negra",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 130000,
+    "total": 130000,
+    "admin": "jparra375@gmail.com",
+    "source": "tienda"
   }
 ]
