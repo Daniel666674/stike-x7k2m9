@@ -135,7 +135,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "20.75",
-        "u": 27
+        "u": 26
       }
     ],
     "sizeLabel": "Medida",
