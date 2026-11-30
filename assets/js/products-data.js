@@ -791,7 +791,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "Cromado",
-        "u": 4,
+        "u": 3,
         "price": 900000
       }
     ],
@@ -815,7 +815,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "160 MM",
-        "u": 2
+        "u": 1
       }
     ],
     "sizeLabel": "Medida",
@@ -848,7 +848,7 @@ window.STIKE_PRODUCTS = [
       {
         "s": "160 MM",
         "c": "Cromado",
-        "u": 2
+        "u": 1
       }
     ]
   },
