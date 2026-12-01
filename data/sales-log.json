@@ -2600,5 +2600,20 @@
     "offCatalog": true,
     "invoice": 3792,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-01T23:27:35.973Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GRIPS CINEMA REYNOLS NEGROS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 50000,
+    "total": 50000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "invoice": 3793,
+    "payment": "Efectivo"
   }
 ]
