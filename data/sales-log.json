@@ -2585,5 +2585,20 @@
     "source": "tienda",
     "invoice": 3791,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-01T20:58:53.365Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GORRA ODY NEGRA LOGO 40 AÑOS MALLA",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 50000,
+    "total": 50000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "invoice": 3792,
+    "payment": "Efectivo"
   }
 ]
