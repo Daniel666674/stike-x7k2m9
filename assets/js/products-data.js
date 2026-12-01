@@ -2209,7 +2209,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 155000,
     "promo": false,
-    "units": 2,
+    "units": 1,
     "imgs": [
       "assets/img/products/plato-trueno-exotic-guard-negro-25t-1.jpg",
       "assets/img/products/plato-trueno-exotic-guard-negro-25t-2.jpg"
