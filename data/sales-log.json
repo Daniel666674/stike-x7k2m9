@@ -2545,5 +2545,17 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-01T00:01:31.263Z",
+    "slug": "pedales-shadow-surface",
+    "name": "Pedales Shadow Surface",
+    "size": null,
+    "color": "Negro",
+    "qty": 1,
+    "unitPrice": 90000,
+    "total": 90000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda"
   }
 ]
