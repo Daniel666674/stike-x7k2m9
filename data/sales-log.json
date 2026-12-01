@@ -2571,5 +2571,19 @@
     "source": "tienda",
     "invoice": 3790,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-01T20:57:41.812Z",
+    "slug": "coraza-odyssey-path-pro",
+    "name": "CORAZA ODYSSEY PATH PRO",
+    "size": "2.40",
+    "color": null,
+    "qty": 1,
+    "unitPrice": 140000,
+    "total": 140000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "invoice": 3791,
+    "payment": "Efectivo"
   }
 ]
