@@ -8201,7 +8201,7 @@ window.STIKE_PRODUCTS = [
     "sizes": [
       {
         "v": "2.40",
-        "u": 2
+        "u": 1
       },
       {
         "v": "2.25",
