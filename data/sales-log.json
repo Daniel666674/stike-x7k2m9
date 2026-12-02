@@ -2615,5 +2615,20 @@
     "offCatalog": true,
     "invoice": 3793,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-02T23:28:32.776Z",
+    "slug": "fuera-de-catalogo",
+    "name": "PEDALES DEMOLITION ROSADO NEGRO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 94000,
+    "total": 94000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "invoice": 3794,
+    "payment": "Efectivo"
   }
 ]
