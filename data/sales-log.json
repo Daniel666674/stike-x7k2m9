@@ -2645,5 +2645,20 @@
     "offCatalog": true,
     "invoice": 3795,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-02T23:30:02.408Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GRIPS FIEND VERDES",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 50000,
+    "total": 50000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "invoice": 3796,
+    "payment": "Efectivo"
   }
 ]
