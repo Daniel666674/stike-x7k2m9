@@ -2660,5 +2660,20 @@
     "offCatalog": true,
     "invoice": 3796,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-02T23:30:27.460Z",
+    "slug": "fuera-de-catalogo",
+    "name": "BARENT BRAINSTON",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 18000,
+    "total": 18000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "invoice": 3797,
+    "payment": "Efectivo"
   }
 ]
