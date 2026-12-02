@@ -2630,5 +2630,20 @@
     "offCatalog": true,
     "invoice": 3794,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-02T23:29:22.816Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GRIPS FIEND ROSADOS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 50000,
+    "total": 50000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "invoice": 3795,
+    "payment": "Efectivo"
   }
 ]
