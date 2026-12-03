@@ -2747,5 +2747,19 @@
     "offCatalog": true,
     "invoice": 3802,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-03T22:31:40.589Z",
+    "slug": "coraza-odyssey-broc",
+    "name": "CORAZA ODYSSEY BROC ",
+    "size": "2.40",
+    "color": null,
+    "qty": 2,
+    "unitPrice": 150000,
+    "total": 300000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "invoice": 3803,
+    "payment": "Efectivo"
   }
 ]
