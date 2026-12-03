@@ -3524,7 +3524,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "S",
-        "u": 1
+        "u": 0
       },
       {
         "v": "M",
