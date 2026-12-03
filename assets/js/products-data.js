@@ -8657,7 +8657,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "M",
-        "u": 1
+        "u": 0
       },
       {
         "v": "L",
