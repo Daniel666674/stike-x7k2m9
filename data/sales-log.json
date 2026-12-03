@@ -2761,5 +2761,19 @@
     "source": "tienda",
     "invoice": 3803,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-03T22:32:28.594Z",
+    "slug": "caja-frente-fate-negra",
+    "name": "Caja De Frente Fate Integrada Negra",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 85000,
+    "total": 85000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "invoice": 3804,
+    "payment": "Efectivo"
   }
 ]
