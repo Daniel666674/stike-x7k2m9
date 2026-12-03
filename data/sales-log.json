@@ -2717,5 +2717,20 @@
     "source": "tienda",
     "invoice": 3800,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-03T22:30:31.622Z",
+    "slug": "fuera-de-catalogo",
+    "name": "NEUMATICO KENDA",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 12000,
+    "total": 12000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "invoice": 3801,
+    "payment": "Efectivo"
   }
 ]
