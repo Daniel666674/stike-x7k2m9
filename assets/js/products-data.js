@@ -8149,7 +8149,7 @@ window.STIKE_PRODUCTS = [
     "sizes": [
       {
         "v": "2.40",
-        "u": 7
+        "u": 5
       }
     ],
     "sizeLabel": "Medida",
