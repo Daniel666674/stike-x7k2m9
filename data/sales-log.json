@@ -2789,5 +2789,19 @@
     "source": "tienda",
     "invoice": 3805,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-04T23:53:11.637Z",
+    "slug": "peg-fate",
+    "name": "PEG FATE",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 80000,
+    "total": 80000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "invoice": 3806,
+    "payment": "Efectivo"
   }
 ]
