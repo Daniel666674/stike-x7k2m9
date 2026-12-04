@@ -2964,7 +2964,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 14000,
     "promo": false,
-    "units": 2,
+    "units": 1,
     "imgs": [
       "assets/img/products/protector-rin-mutanty-elite-1.jpg"
     ],
@@ -9472,7 +9472,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 180,
     "promo": false,
-    "units": 1,
+    "units": 0,
     "combos": null,
     "imgs": [
       "assets/img/products/0a8a498a-6365-4ed9-a1ae-db132e022755.jpg",
