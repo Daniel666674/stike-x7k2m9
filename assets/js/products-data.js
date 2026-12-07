@@ -9470,7 +9470,7 @@ window.STIKE_PRODUCTS = [
       "GUARDIA EN  NYLON DE ALTA RESISTENCIA",
       "DISPONIBLE EN 28 DIENTES"
     ],
-    "price": 180,
+    "price": 180000,
     "promo": false,
     "units": 0,
     "combos": null,
