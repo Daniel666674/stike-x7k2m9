@@ -7827,7 +7827,7 @@ window.STIKE_PRODUCTS = [
     "sizes": [
       {
         "v": "S",
-        "u": 2
+        "u": 1
       },
       {
         "v": "M",
@@ -7837,14 +7837,14 @@ window.STIKE_PRODUCTS = [
     "colors": [
       {
         "v": "rrojouevo color",
-        "u": 4
+        "u": 3
       }
     ],
     "combos": [
       {
         "s": "S",
         "c": "rrojouevo color",
-        "u": 2
+        "u": 1
       },
       {
         "s": "M",
