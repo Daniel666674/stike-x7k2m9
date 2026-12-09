@@ -2831,5 +2831,19 @@
     "source": "tienda",
     "invoice": 3808,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-09T17:06:37.701Z",
+    "slug": "coraza-cult-dehart",
+    "name": "CORAZA CULT DEHART ",
+    "size": null,
+    "color": null,
+    "qty": 2,
+    "unitPrice": 150000,
+    "total": 300000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "invoice": 3809,
+    "payment": "Efectivo"
   }
 ]
