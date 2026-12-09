@@ -2894,5 +2894,18 @@
     "total": 60000,
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-12-09T22:14:22.878Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CAMISETA BLANCA LETRA VERDE CIRCUIT TALLA M",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 50000,
+    "total": 50000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
