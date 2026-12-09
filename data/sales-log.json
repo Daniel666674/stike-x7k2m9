@@ -2817,5 +2817,19 @@
     "source": "tienda",
     "invoice": 3807,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-09T16:22:54.429Z",
+    "slug": "hub-guard-trasero-normal-brainstorm",
+    "name": "Hub Guard Trasero Brainstorm Normal Nylon",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 30000,
+    "total": 30000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "invoice": 3808,
+    "payment": "Efectivo"
   }
 ]
