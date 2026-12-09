@@ -2882,5 +2882,17 @@
     "total": 300000,
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-12-09T22:05:38.236Z",
+    "slug": "grips-odi-soft-negros",
+    "name": "Grips ODI Soft Negros",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 60000,
+    "total": 60000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda"
   }
 ]
