@@ -2845,5 +2845,17 @@
     "source": "tienda",
     "invoice": 3809,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-09T17:07:14.863Z",
+    "slug": "cadena-cult-510",
+    "name": "CADENA CULT 510",
+    "size": null,
+    "color": "Negro",
+    "qty": 1,
+    "unitPrice": 80000,
+    "total": 80000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda"
   }
 ]
