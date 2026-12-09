@@ -3104,7 +3104,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 30000,
     "promo": false,
-    "units": 1,
+    "units": 0,
     "imgs": [
       "assets/img/products/hub-guard-trasero-normal-brainstorm-2.jpg"
     ],
