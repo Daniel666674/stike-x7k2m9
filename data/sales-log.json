@@ -2870,5 +2870,17 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-09T17:09:30.701Z",
+    "slug": "casco-tsg-evolution",
+    "name": "CASCO TSG EVOLUTION",
+    "size": "S",
+    "color": "rrojouevo color",
+    "qty": 1,
+    "unitPrice": 300000,
+    "total": 300000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda"
   }
 ]
