@@ -2935,5 +2935,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-10T21:44:43.867Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GORRA FATA LOGO F ROJO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 80000,
+    "total": 80000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
