@@ -2922,5 +2922,18 @@
     "offCatalog": true,
     "invoice": 3810,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-10T21:43:50.166Z",
+    "slug": "fuera-de-catalogo",
+    "name": "BIELAS SUNDAY SAKER 165 MM NEGRAS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 370000,
+    "total": 370000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
