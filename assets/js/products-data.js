@@ -1517,7 +1517,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 220000,
     "promo": false,
-    "units": 1,
+    "units": 0,
     "imgs": [
       "assets/img/products/timon-rant-4-piezas-negro-95-1.jpg"
     ],
