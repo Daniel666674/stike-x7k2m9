@@ -2907,5 +2907,20 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-10T21:42:44.207Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CASCO PROTEC CLASICO NEGRO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 250000,
+    "total": 250000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "invoice": 3810,
+    "payment": "Efectivo"
   }
 ]
