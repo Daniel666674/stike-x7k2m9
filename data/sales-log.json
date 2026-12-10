@@ -2948,5 +2948,19 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-10T21:47:06.049Z",
+    "slug": "timon-rant-4-piezas-negro-95",
+    "name": "Timón Rant 4 Piezas Negro 9.5",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 220000,
+    "total": 220000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "invoice": 3811,
+    "payment": "Efectivo"
   }
 ]
