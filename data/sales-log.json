@@ -3040,5 +3040,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-11T22:12:37.555Z",
+    "slug": "fuera-de-catalogo",
+    "name": "TENNIS FADE JORIS NEGRO/GOMA 41",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 160000,
+    "total": 160000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
