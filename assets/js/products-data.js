@@ -5530,7 +5530,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 130000,
     "promo": false,
-    "units": 5,
+    "units": 4,
     "imgs": [
       "assets/img/products/8e06d778-937d-4c9a-b483-e16790a7db17.jpg"
     ],
