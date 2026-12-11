@@ -4969,7 +4969,7 @@ window.STIKE_PRODUCTS = [
       },
       {
         "v": "Largo",
-        "u": 1
+        "u": 0
       }
     ],
     "sizeLabel": "Largo",
