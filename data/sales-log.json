@@ -3118,5 +3118,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-11T22:15:30.957Z",
+    "slug": "fuera-de-catalogo",
+    "name": "NEUMATICOS KENNDA",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 12000,
+    "total": 12000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
