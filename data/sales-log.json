@@ -3234,5 +3234,17 @@
     "total": 45000,
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-12-11T22:19:06.169Z",
+    "slug": "rodilleras-comunity",
+    "name": "RODILLERAS COMUNITY",
+    "size": "S",
+    "color": null,
+    "qty": 1,
+    "unitPrice": 300000,
+    "total": 300000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda"
   }
 ]
