@@ -3311,5 +3311,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-11T22:22:13.073Z",
+    "slug": "fuera-de-catalogo",
+    "name": "BICLETA PIRAÑA GAMA MEDIA",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 2500000,
+    "total": 2500000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
