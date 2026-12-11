@@ -2962,5 +2962,19 @@
     "source": "tienda",
     "invoice": 3811,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-11T21:28:52.723Z",
+    "slug": "silla-fate-pivotal-cuero-negra",
+    "name": "Silla Pivotal Fate Cuero Negra",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 130000,
+    "total": 130000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "invoice": 3812,
+    "payment": "Efectivo"
   }
 ]
