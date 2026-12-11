@@ -3350,5 +3350,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-11T23:34:16.589Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GORRO OJO BMX VERDE OLIVA",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 30000,
+    "total": 30000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
