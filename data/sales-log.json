@@ -3002,5 +3002,17 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-11T22:10:37.615Z",
+    "slug": "pedales-odyssey-twisted-pro-pc",
+    "name": "PEDALES ODYSSEY TWISTED PRO PC",
+    "size": null,
+    "color": "Negro",
+    "qty": 1,
+    "unitPrice": 80000,
+    "total": 80000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda"
   }
 ]
