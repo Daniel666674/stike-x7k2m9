@@ -3298,5 +3298,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-11T22:21:39.889Z",
+    "slug": "fuera-de-catalogo",
+    "name": "B-B MUTAMTY MID 19MM",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 80000,
+    "total": 80000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
