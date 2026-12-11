@@ -8362,7 +8362,7 @@ window.STIKE_PRODUCTS = [
     "sizes": [
       {
         "v": "S",
-        "u": 3
+        "u": 2
       },
       {
         "v": "M",
