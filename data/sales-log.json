@@ -3014,5 +3014,18 @@
     "total": 80000,
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-12-11T22:11:17.410Z",
+    "slug": "fuera-de-catalogo",
+    "name": "TENNIS NUCLEO HIBRID LOW NEGRO 41",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 170000,
+    "total": 170000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
