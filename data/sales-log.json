@@ -3246,5 +3246,18 @@
     "total": 300000,
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-12-11T22:19:40.810Z",
+    "slug": "fuera-de-catalogo",
+    "name": "JUEGOS DE RADIOS",
+    "size": null,
+    "color": null,
+    "qty": 2,
+    "unitPrice": 10000,
+    "total": 20000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
