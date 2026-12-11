@@ -3259,5 +3259,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-11T22:20:13.500Z",
+    "slug": "fuera-de-catalogo",
+    "name": "MEDIAS VANS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 45000,
+    "total": 45000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
