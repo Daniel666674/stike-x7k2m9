@@ -3092,5 +3092,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-11T22:14:44.700Z",
+    "slug": "fuera-de-catalogo",
+    "name": "SILLA ANIMAL CUSH NEGRA",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 180000,
+    "total": 180000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
