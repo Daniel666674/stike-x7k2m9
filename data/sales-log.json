@@ -3209,5 +3209,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-11T22:18:24.797Z",
+    "slug": "fuera-de-catalogo",
+    "name": "SILLA FATE CUERO NEGRO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 130000,
+    "total": 130000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
