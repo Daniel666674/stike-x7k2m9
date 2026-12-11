@@ -3183,5 +3183,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-11T22:17:29.224Z",
+    "slug": "fuera-de-catalogo",
+    "name": "PEDALES RANT ROJOS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 73000,
+    "total": 73000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
