@@ -3337,5 +3337,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-11T22:23:30.278Z",
+    "slug": "fuera-de-catalogo",
+    "name": "BARENDS BRAINSTON BLANCOS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 18000,
+    "total": 18000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
