@@ -3131,5 +3131,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-11T22:15:56.529Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GRIPS ODI XL NEGROS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 70000,
+    "total": 70000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
