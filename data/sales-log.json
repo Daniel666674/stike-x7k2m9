@@ -2976,5 +2976,18 @@
     "source": "tienda",
     "invoice": 3812,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-11T21:56:41.479Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CAMISETA MARCA LOGO VANS NEGRA XL",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 60000,
+    "total": 60000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
