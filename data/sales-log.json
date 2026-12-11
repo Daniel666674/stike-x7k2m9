@@ -3324,5 +3324,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-11T22:23:01.952Z",
+    "slug": "fuera-de-catalogo",
+    "name": "PEGS FIEND CROMOLIO",
+    "size": null,
+    "color": null,
+    "qty": 2,
+    "unitPrice": 80000,
+    "total": 160000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
