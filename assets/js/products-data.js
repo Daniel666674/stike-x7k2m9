@@ -1048,7 +1048,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 85000,
     "promo": false,
-    "units": 6,
+    "units": 5,
     "imgs": [
       "assets/img/products/pedales-fiend-reynolds-blancos-1.jpg"
     ],
