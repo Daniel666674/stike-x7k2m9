@@ -3453,5 +3453,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-15T21:50:45.278Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CAJAS CENTRO AMERICANO BALINERAS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 25000,
+    "total": 25000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
