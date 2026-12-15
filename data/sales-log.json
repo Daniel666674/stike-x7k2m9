@@ -3363,5 +3363,17 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-15T20:32:39.770Z",
+    "slug": "marco-fiend-shapershifter-320",
+    "name": "Marco Fiend Shapershifter 320",
+    "size": "20.5",
+    "color": "Negro brillante",
+    "qty": 1,
+    "unitPrice": 1850000,
+    "total": 1850000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda"
   }
 ]
