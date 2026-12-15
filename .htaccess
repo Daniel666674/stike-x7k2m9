@@ -66,8 +66,6 @@ DirectoryIndex index.html
   RewriteRule ^producto/cana-fiend-reynolds-v4-negra\.html$ /producto/cana-fiend-reynolds-v4.html [R=301,L]
   RewriteRule ^producto/cassette-trueno-v2-negro-derecha\.html$ /producto/cassette-trueno-v2-negro.html [R=301,L]
   RewriteRule ^producto/cassette-trueno-v2-negro-izquierda\.html$ /producto/cassette-trueno-v2-negro.html [R=301,L]
-  RewriteRule ^producto/chaqueta-nightmare-aguamarina\.html$ /producto/chaqueta-nightmare.html [R=301,L]
-  RewriteRule ^producto/chaqueta-nightmare-negro\.html$ /producto/chaqueta-nightmare.html [R=301,L]
   RewriteRule ^producto/funda-peg-fate-43\.html$ /producto/cubierta-peg-fate.html [R=301,L]
   RewriteRule ^producto/funda-peg-fate-45\.html$ /producto/cubierta-peg-fate.html [R=301,L]
   RewriteRule ^producto/llavero-pedal-kboom-v2-amarillo\.html$ /producto/llavero-pedal-kboom-v2.html [R=301,L]

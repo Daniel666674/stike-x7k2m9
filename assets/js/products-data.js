@@ -1524,156 +1524,6 @@ window.STIKE_PRODUCTS = [
     "published": true
   },
   {
-    "slug": "buzo-nightmare-gris",
-    "sku": "ROP-NIG-001",
-    "n": "Buzo Nightmare Gris Jaspeado",
-    "brand": "Nightmare",
-    "cat": "ropa",
-    "sub": "Busos y Chaquetas",
-    "spec": [
-      "Color: Gris jaspeado",
-      "Cierre: Cremallera completa",
-      "Tela: Algodón/Poliéster"
-    ],
-    "price": 120000,
-    "promo": false,
-    "sizes": [
-      {
-        "v": "S",
-        "u": 1
-      },
-      {
-        "v": "M",
-        "u": 0
-      },
-      {
-        "v": "L",
-        "u": 0
-      }
-    ],
-    "imgs": [
-      "assets/img/products/buzo-nightmare-gris-1.jpg",
-      "assets/img/products/5580634b-3f6e-4203-ad78-4ff933bfd2e2.jpg",
-      "assets/img/products/buzo-nightmare-gris-2.jpg"
-    ],
-    "published": true
-  },
-  {
-    "slug": "chaqueta-nightmare",
-    "sku": "ROP-NIG-002",
-    "n": "Chaqueta Nightmare",
-    "brand": "Nightmare",
-    "cat": "ropa",
-    "sub": "Busos y Chaquetas",
-    "spec": [
-      "Tela: Satinada, rompevientos",
-      "Cierre: Cremallera completa"
-    ],
-    "price": 120000,
-    "promo": false,
-    "sizes": [
-      {
-        "v": "S",
-        "u": 2
-      },
-      {
-        "v": "M",
-        "u": 1
-      },
-      {
-        "v": "L",
-        "u": 1
-      },
-      {
-        "v": "XL",
-        "u": 0
-      },
-      {
-        "v": "XXL",
-        "u": 0
-      }
-    ],
-    "colors": [
-      {
-        "v": "Aguamarina",
-        "u": 1
-      },
-      {
-        "v": "Negro",
-        "u": 3
-      }
-    ],
-    "combos": [
-      {
-        "s": "S",
-        "c": "Aguamarina",
-        "u": 1
-      },
-      {
-        "s": "S",
-        "c": "Negro",
-        "u": 1
-      },
-      {
-        "s": "M",
-        "c": "Aguamarina",
-        "u": 0
-      },
-      {
-        "s": "M",
-        "c": "Negro",
-        "u": 1
-      },
-      {
-        "s": "L",
-        "c": "Aguamarina",
-        "u": 0
-      },
-      {
-        "s": "L",
-        "c": "Negro",
-        "u": 1
-      },
-      {
-        "s": "XL",
-        "c": "Aguamarina",
-        "u": 0
-      },
-      {
-        "s": "XL",
-        "c": "Negro",
-        "u": 0
-      },
-      {
-        "s": "XXL",
-        "c": "Aguamarina",
-        "u": 0
-      },
-      {
-        "s": "XXL",
-        "c": "Negro",
-        "u": 0
-      }
-    ],
-    "imgs": [
-      "assets/img/products/chaqueta-nightmare-aguamarina-1.jpg",
-      "assets/img/products/chaqueta-nightmare-aguamarina-2.jpg",
-      "assets/img/products/44967b86-615a-468b-8b1b-c250cf8143d0.jpg",
-      "assets/img/products/adf3825c-f657-4572-bded-5d086750324c.jpg",
-      "assets/img/products/192e6a90-ca08-4468-98e7-5d6303258d5a.jpg",
-      "assets/img/products/0cd73d14-5201-4841-a9a2-b1ffb8de3e49.jpg"
-    ],
-    "imgColorMap": {
-      "assets/img/products/chaqueta-nightmare-aguamarina-1.jpg": "Aguamarina",
-      "assets/img/products/chaqueta-nightmare-aguamarina-2.jpg": "Aguamarina",
-      "assets/img/products/44967b86-615a-468b-8b1b-c250cf8143d0.jpg": "Aguamarina",
-      "assets/img/products/adf3825c-f657-4572-bded-5d086750324c.jpg": "Negro",
-      "assets/img/products/192e6a90-ca08-4468-98e7-5d6303258d5a.jpg": "Negro",
-      "assets/img/products/0cd73d14-5201-4841-a9a2-b1ffb8de3e49.jpg": "Negro"
-    },
-    "published": true
-  },
-  {
     "slug": "buzo-xoxo-verde",
     "sku": "ROP-XOX-001",
     "n": "Buzo XOXO Verde Wile E. Coyote",
@@ -1706,11 +1556,13 @@ window.STIKE_PRODUCTS = [
       }
     ],
     "imgs": [
-      "assets/img/products/buzo-xoxo-verde-1.jpg",
-      "assets/img/products/878cc7ce-4906-4555-8066-625a68aeeb41.jpg",
-      "assets/img/products/buzo-xoxo-verde-2.jpg"
+      "assets/img/products/7df35f95-4ac7-42d7-bd6f-4acdbbde2137.jpg",
+      "assets/img/products/aa02d978-4f44-4fb5-bea6-d9f9316d050a.jpg",
+      "assets/img/products/979184de-167d-4a5e-a183-3c1612a81352.jpg",
+      "assets/img/products/746e1a7a-8f48-4944-994d-e0b2bc49ff61.jpg"
     ],
-    "published": true
+    "published": true,
+    "combos": null
   },
   {
     "slug": "buzo-xoxo-vinotinto",
@@ -1745,10 +1597,13 @@ window.STIKE_PRODUCTS = [
       }
     ],
     "imgs": [
-      "assets/img/products/buzo-xoxo-vinotinto-2.jpg",
-      "assets/img/products/beccf633-4581-432c-9068-ff56286dd4a4.jpg"
+      "assets/img/products/d598c204-6fec-4df9-9b11-af33562f36ab.jpg",
+      "assets/img/products/1d713a99-1a90-4624-98a9-a12f1567acf6.jpg",
+      "assets/img/products/eed3c44f-3a94-4a27-b1e4-16bd0b4c385e.jpg",
+      "assets/img/products/a1786967-bf91-4293-874e-05fee24d23c9.jpg"
     ],
-    "published": true
+    "published": true,
+    "combos": null
   },
   {
     "slug": "buzo-freaak-azul-camel",
@@ -1778,113 +1633,13 @@ window.STIKE_PRODUCTS = [
       }
     ],
     "imgs": [
-      "assets/img/products/buzo-freaak-azul-camel-2.jpg?v=1790048195771",
-      "assets/img/products/1bc7fee5-f935-4f27-97ec-1934b155e0b8.jpg",
-      "assets/img/products/buzo-freaak-azul-camel-1.jpg"
+      "assets/img/products/8435bfad-6c36-407f-b9e9-c7899f005caf.jpg",
+      "assets/img/products/2a7099d5-5beb-4e60-b90e-fd0a151d8243.jpg",
+      "assets/img/products/506e8a02-82c5-43e5-aa5c-383374f444be.jpg",
+      "assets/img/products/c5e0885b-5647-4ba9-ba72-996b19105780.jpg"
     ],
-    "published": true
-  },
-  {
-    "slug": "buzo-fox-procircuit",
-    "sku": "ROP-FOX-001",
-    "n": "Buzo Fox Pro Circuit Negro y Gris",
-    "brand": "Fox",
-    "cat": "ropa",
-    "sub": "Busos y Chaquetas",
-    "spec": [
-      "Color: Negro y gris",
-      "Estampado: Fox Pro Circuit"
-    ],
-    "price": 120000,
-    "promo": false,
-    "sizes": [
-      {
-        "v": "S",
-        "u": 1
-      },
-      {
-        "v": "M",
-        "u": 1
-      },
-      {
-        "v": "L",
-        "u": 1
-      }
-    ],
-    "imgs": [
-      "assets/img/products/buzo-fox-procircuit-1.jpg",
-      "assets/img/products/c86545f8-9de7-4715-8133-2095af392ca0.jpg",
-      "assets/img/products/e21e8a2f-72a4-41c6-a6df-a91b6d4d2758.jpg"
-    ],
-    "published": true
-  },
-  {
-    "slug": "chaqueta-micos-trails",
-    "sku": "ROP-MIC-001",
-    "n": "Chaqueta Micos Trails Negro y Dorado",
-    "brand": "Micos Trails",
-    "cat": "ropa",
-    "sub": "Busos y Chaquetas",
-    "spec": [
-      "Color: Negro y dorado",
-      "Tela: Satinada, rompevientos"
-    ],
-    "price": 120000,
-    "promo": false,
-    "sizes": [
-      {
-        "v": "S",
-        "u": 0
-      },
-      {
-        "v": "M",
-        "u": 0
-      },
-      {
-        "v": "L",
-        "u": 1
-      }
-    ],
-    "imgs": [
-      "assets/img/products/chaqueta-micos-trails-1.jpg",
-      "assets/img/products/chaqueta-micos-trails-2.jpg"
-    ],
-    "published": true
-  },
-  {
-    "slug": "chaqueta-nightmare-naranja",
-    "sku": "ROP-NIG-003",
-    "n": "Chaqueta Nightmare Naranja y Negro",
-    "brand": "Nightmare",
-    "cat": "ropa",
-    "sub": "Busos y Chaquetas",
-    "spec": [
-      "Color: Naranja y negro",
-      "Tela: Rompevientos",
-      "Cierre: Cremallera completa"
-    ],
-    "price": 120000,
-    "promo": false,
-    "sizes": [
-      {
-        "v": "S",
-        "u": 0
-      },
-      {
-        "v": "M",
-        "u": 0
-      },
-      {
-        "v": "L",
-        "u": 1
-      }
-    ],
-    "imgs": [
-      "assets/img/products/chaqueta-nightmare-naranja-1.jpg",
-      "assets/img/products/2a13077d-d611-4a13-9e79-a7fbfbc59be3.jpg",
-      "assets/img/products/chaqueta-nightmare-naranja-2.jpg?v=1790048212453"
-    ],
-    "published": true
+    "published": true,
+    "combos": null
   },
   {
     "slug": "buzo-vans",
@@ -1915,11 +1670,13 @@ window.STIKE_PRODUCTS = [
       }
     ],
     "imgs": [
-      "assets/img/products/5564bd64-8856-445f-b385-e077e70bbc4d.jpg",
-      "assets/img/products/71f8aee2-000b-4853-8498-414f5b5d4b06.jpg?v=1790048858245",
-      "assets/img/products/ce1c910d-cf08-45e4-9715-15a54a4478b6.jpg"
+      "assets/img/products/a79ad151-f3bf-446b-a00a-078268889bb1.jpg",
+      "assets/img/products/37e28d89-45e5-4306-b416-3a148602f2ac.jpg",
+      "assets/img/products/5c996b51-f8b0-4ffd-809d-9ce6510e5d79.jpg",
+      "assets/img/products/a652b264-a14f-4a9e-83b8-f9b067285cb3.jpg"
     ],
-    "published": true
+    "published": true,
+    "combos": null
   },
   {
     "slug": "buzo-vanz-verde-a-cuadros",
@@ -1958,53 +1715,13 @@ window.STIKE_PRODUCTS = [
       }
     ],
     "imgs": [
-      "assets/img/products/ab1e5417-8660-469c-a8a1-6a77d895ea7d.jpg",
-      "assets/img/products/6eaaa212-2731-46fa-875b-547185c67698.jpg",
-      "assets/img/products/ed9837ea-be09-462b-9c9a-acf7bbf63fab.jpg"
+      "assets/img/products/1365380e-52b5-486c-9969-1465cc19cd8d.jpg",
+      "assets/img/products/d741e954-8db7-4135-bcf1-283fc1ff8f5f.jpg",
+      "assets/img/products/418c1168-6158-4f43-bec2-9bd816943b34.jpg",
+      "assets/img/products/d3f3fdeb-e86d-4420-b83a-a5055a3585f9.jpg"
     ],
     "published": true,
     "combos": null
-  },
-  {
-    "slug": "buzo-freaak-azul-y-gris",
-    "sku": "ROP-FRE-002",
-    "n": "Buzo Freaak Azul y GRIS",
-    "brand": "Total BMX",
-    "cat": "ropa",
-    "sub": "Busos y Chaquetas",
-    "spec": [
-      "Color: Azul y GRIS",
-      "Cierre: Cremallera completa"
-    ],
-    "price": 120000,
-    "promo": false,
-    "sizes": [
-      {
-        "v": "S",
-        "u": 0
-      },
-      {
-        "v": "M",
-        "u": 1
-      },
-      {
-        "v": "L",
-        "u": 0
-      },
-      {
-        "v": "XL",
-        "u": 0
-      },
-      {
-        "v": "XXL",
-        "u": 0
-      }
-    ],
-    "imgs": [
-      "assets/img/products/df0b74e6-98c0-40b5-b860-d732dd185ad1.jpg",
-      "assets/img/products/8a9bac5f-6fd4-4a22-ac8c-38d50da53200.jpg"
-    ],
-    "published": true
   },
   {
     "slug": "cana-sunday-freeze-topload-negra",
