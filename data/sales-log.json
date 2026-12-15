@@ -3401,5 +3401,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-15T21:48:33.304Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GORRA DE KALLE MORADA",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 65000,
+    "total": 65000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
