@@ -3479,5 +3479,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-15T21:52:29.895Z",
+    "slug": "fuera-de-catalogo",
+    "name": "PEDALES FIEND BLANCOS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 85000,
+    "total": 85000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
