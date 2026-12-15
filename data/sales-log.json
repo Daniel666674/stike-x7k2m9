@@ -3531,5 +3531,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-15T21:56:35.788Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GORRA DE KALLE VERDE MILITAR",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 65000,
+    "total": 65000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
