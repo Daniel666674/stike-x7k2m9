@@ -3375,5 +3375,18 @@
     "total": 1850000,
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-12-15T21:46:58.923Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GORRA MARCA LOGO VANS NRGRA BLANCO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 50000,
+    "total": 50000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
