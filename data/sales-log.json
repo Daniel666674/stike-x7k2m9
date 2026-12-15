@@ -3414,5 +3414,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-15T21:49:27.359Z",
+    "slug": "fuera-de-catalogo",
+    "name": "BIELAS FEDERAL 160 NEGRAS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 880000,
+    "total": 880000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
