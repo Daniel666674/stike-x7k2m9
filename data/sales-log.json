@@ -3596,5 +3596,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-15T22:00:11.578Z",
+    "slug": "fuera-de-catalogo",
+    "name": "NEUMATICOS RIDE NOW",
+    "size": null,
+    "color": null,
+    "qty": 2,
+    "unitPrice": 150000,
+    "total": 300000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
