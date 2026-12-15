@@ -304,7 +304,7 @@ window.STIKE_PRODUCTS = [
     "sizes": [
       {
         "v": "20.5",
-        "u": 3
+        "u": 2
       },
       {
         "v": "20.75",
@@ -315,7 +315,7 @@ window.STIKE_PRODUCTS = [
     "colors": [
       {
         "v": "Negro brillante",
-        "u": 1
+        "u": 0
       },
       {
         "v": "Gris mate",
@@ -334,7 +334,7 @@ window.STIKE_PRODUCTS = [
       {
         "s": "20.5",
         "c": "Negro brillante",
-        "u": 1
+        "u": 0
       },
       {
         "s": "20.5",
