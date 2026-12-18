@@ -3700,5 +3700,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-18T22:59:50.409Z",
+    "slug": "fuera-de-catalogo",
+    "name": "ESPRINS FREECO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 40000,
+    "total": 40000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
