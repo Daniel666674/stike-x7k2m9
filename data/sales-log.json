@@ -3635,5 +3635,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-18T22:56:33.469Z",
+    "slug": "fuera-de-catalogo",
+    "name": "JUEGP DE RADIOS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 10000,
+    "total": 10000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
