@@ -3830,5 +3830,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-18T23:06:14.832Z",
+    "slug": "fuera-de-catalogo",
+    "name": "RODICANILLERA R2 TALLA M",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 155000,
+    "total": 155000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
