@@ -3687,5 +3687,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-18T22:59:21.336Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CORAZA ODYSSEY BROC 2.40",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 150000,
+    "total": 150000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
