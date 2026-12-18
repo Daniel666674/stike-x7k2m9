@@ -3778,5 +3778,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-18T23:03:02.425Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CAMIBUSO PRIMITIVE NEGRO LOGO MONSTER TALLA M",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 60000,
+    "total": 60000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
