@@ -3817,5 +3817,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-18T23:05:19.214Z",
+    "slug": "fuera-de-catalogo",
+    "name": "ZAPATOS FADE JOY TALLA 40 NEGRO GRIS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 160000,
+    "total": 160000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
