@@ -3622,5 +3622,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-18T22:56:11.750Z",
+    "slug": "fuera-de-catalogo",
+    "name": "MANZANA OP CROMADA",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 100000,
+    "total": 100000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
