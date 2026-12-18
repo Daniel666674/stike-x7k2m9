@@ -3739,5 +3739,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-18T23:01:33.072Z",
+    "slug": "fuera-de-catalogo",
+    "name": "TIMON ODYSSEY SUPER HIGHWAY NEGREO 9.5",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 500000,
+    "total": 500000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
