@@ -3869,5 +3869,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-19T00:23:29.907Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CASCO NITRO CIRCUS GRIS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 300000,
+    "total": 300000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
