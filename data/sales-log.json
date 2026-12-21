@@ -3907,5 +3907,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-21T16:54:18.367Z",
+    "slug": "fuera-de-catalogo",
+    "name": "JERSY FOX NEGRO TALLA S",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 60000,
+    "total": 60000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
