@@ -4349,5 +4349,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-21T23:27:28.354Z",
+    "slug": "fuera-de-catalogo",
+    "name": "BUSO MARCA NEGRO LOGO ANIMAL XL",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 120000,
+    "total": 120000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
