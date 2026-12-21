@@ -4336,5 +4336,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-21T23:27:06.411Z",
+    "slug": "fuera-de-catalogo",
+    "name": "SILLA ANIMAL",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 180000,
+    "total": 180000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
