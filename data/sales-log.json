@@ -4284,5 +4284,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-21T17:09:12.906Z",
+    "slug": "fuera-de-catalogo",
+    "name": "ENRADIADAS",
+    "size": null,
+    "color": null,
+    "qty": 2,
+    "unitPrice": 20000,
+    "total": 40000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
