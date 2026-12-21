@@ -4271,5 +4271,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-21T17:08:45.786Z",
+    "slug": "fuera-de-catalogo",
+    "name": "NEUMATICOS KENDA",
+    "size": null,
+    "color": null,
+    "qty": 2,
+    "unitPrice": 12000,
+    "total": 24000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
