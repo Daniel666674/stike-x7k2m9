@@ -3894,5 +3894,18 @@
     "total": 85000,
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-12-21T16:53:52.250Z",
+    "slug": "fuera-de-catalogo",
+    "name": "PEDALES CULT DAK NEGROS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 85000,
+    "total": 85000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
