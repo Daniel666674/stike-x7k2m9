@@ -4206,5 +4206,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-21T17:06:16.994Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CONIX MUTANTY H25 NEGRO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 30000,
+    "total": 30000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
