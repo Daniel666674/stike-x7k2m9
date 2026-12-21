@@ -3030,7 +3030,7 @@ window.STIKE_PRODUCTS = [
     "sizes": [
       {
         "v": "S",
-        "u": 2
+        "u": 1
       },
       {
         "v": "M",
