@@ -3972,5 +3972,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-21T16:57:01.451Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CASSETTE DEMOLITION NEGRO LHD",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 750000,
+    "total": 750000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
