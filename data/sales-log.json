@@ -4377,5 +4377,18 @@
     "offCatalog": true,
     "invoice": 3813,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-22T00:33:55.813Z",
+    "slug": "fuera-de-catalogo",
+    "name": "TIMON FIEND TEAM 9,75 NEGRO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 360000,
+    "total": 360000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
