@@ -4390,5 +4390,17 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-22T00:38:15.682Z",
+    "slug": "marco-fate-namaste-v2",
+    "name": "Marco Fate Namaste V2",
+    "size": "20.75",
+    "color": null,
+    "qty": 1,
+    "unitPrice": 1040000,
+    "total": 1040000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda"
   }
 ]
