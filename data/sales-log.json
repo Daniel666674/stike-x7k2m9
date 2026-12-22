@@ -4636,5 +4636,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-22T23:24:59.487Z",
+    "slug": "fuera-de-catalogo",
+    "name": "MEDIAS VANS CAMUFLADAS LINEA NARNJA",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 25000,
+    "total": 25000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
