@@ -4441,5 +4441,18 @@
     "source": "tienda",
     "invoice": 3814,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-22T23:05:38.600Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GRIPS NOETRAIL GRISES",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 16000,
+    "total": 16000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
