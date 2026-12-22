@@ -3180,7 +3180,7 @@ window.STIKE_PRODUCTS = [
     "colors": [
       {
         "v": "Negro",
-        "u": 21
+        "u": 20
       },
       {
         "v": "Cromado",
