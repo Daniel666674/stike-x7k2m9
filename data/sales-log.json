@@ -4427,5 +4427,19 @@
     "total": 63750,
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-12-22T23:03:37.979Z",
+    "slug": "plato-fate-garuda-28t",
+    "name": "Plato Fate Garuda 28T con Guardia",
+    "size": null,
+    "color": "Negro",
+    "qty": 1,
+    "unitPrice": 230000,
+    "total": 230000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "invoice": 3814,
+    "payment": "Efectivo"
   }
 ]
