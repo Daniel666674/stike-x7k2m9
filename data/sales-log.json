@@ -4558,5 +4558,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-22T23:09:56.729Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CORAZAS OPTIMUS",
+    "size": null,
+    "color": null,
+    "qty": 2,
+    "unitPrice": 35000,
+    "total": 70000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
