@@ -4454,5 +4454,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-22T23:05:58.971Z",
+    "slug": "fuera-de-catalogo",
+    "name": "EJE 8 ESTRIAS MUTANTY",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 40000,
+    "total": 40000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
