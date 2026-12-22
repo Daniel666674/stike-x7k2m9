@@ -4542,7 +4542,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 95000,
     "promo": false,
-    "units": 2,
+    "units": 1,
     "imgs": [
       "assets/img/products/pedales-kink-hemlock-negro-1.jpg",
       "assets/img/products/pedales-kink-hemlock-negro-2.jpg"
