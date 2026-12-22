@@ -4545,5 +4545,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-22T23:09:30.241Z",
+    "slug": "fuera-de-catalogo",
+    "name": "MARCO MUTANTY IMPERIAL ROJO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 900000,
+    "total": 900000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
