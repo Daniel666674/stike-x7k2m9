@@ -2259,7 +2259,7 @@ window.STIKE_PRODUCTS = [
     ],
     "price": 85000,
     "promo": false,
-    "units": 50,
+    "units": 49,
     "imgs": [
       "assets/img/products/caja-frente-fate-negra-1.jpg"
     ],
