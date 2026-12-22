@@ -4597,5 +4597,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-22T23:16:36.133Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CAMISETA PRIMITIVE VERDE TALLA S LOGO AMARILL CALAVERA KINGK",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 50000,
+    "total": 50000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
