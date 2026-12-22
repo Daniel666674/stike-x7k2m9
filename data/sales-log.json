@@ -4402,5 +4402,18 @@
     "total": 1040000,
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-12-22T00:38:51.866Z",
+    "slug": "fuera-de-catalogo",
+    "name": "PINTURA",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 120000,
+    "total": 120000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
