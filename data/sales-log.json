@@ -4649,5 +4649,17 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-22T23:37:19.908Z",
+    "slug": "pedales-kink-hemlock-negro",
+    "name": "Pedales Kink Hemlock Negro",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 95000,
+    "total": 95000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda"
   }
 ]
