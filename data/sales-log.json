@@ -4726,5 +4726,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-23T22:18:13.217Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GRIPS ONETRAIL COLORIDO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 17000,
+    "total": 17000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
