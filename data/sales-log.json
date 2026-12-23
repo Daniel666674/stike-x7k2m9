@@ -4675,5 +4675,18 @@
     "source": "tienda",
     "invoice": 3815,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-23T17:48:54.636Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CASCO ONE TRAIL URBAN NX",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 70000,
+    "total": 70000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
