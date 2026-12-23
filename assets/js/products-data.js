@@ -2947,7 +2947,7 @@ window.STIKE_PRODUCTS = [
     "sizes": [
       {
         "v": "1019mm",
-        "u": 1
+        "u": 0
       },
       {
         "v": "1022mm",
