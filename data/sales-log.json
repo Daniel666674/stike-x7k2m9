@@ -4765,5 +4765,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-23T22:19:27.898Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CAMISETA MARCA BLANCA LOGO FOX ROJO LETRAS NEGRAS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 50000,
+    "total": 50000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
