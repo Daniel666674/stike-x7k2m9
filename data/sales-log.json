@@ -4791,5 +4791,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-23T22:20:10.490Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CORAZA PAT PRO BAJA PRECION",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 150000,
+    "total": 150000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
