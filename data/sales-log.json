@@ -4661,5 +4661,19 @@
     "total": 95000,
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-12-23T17:48:21.444Z",
+    "slug": "manzana-trasera-cassete-gw",
+    "name": "Manzana trasera cassete GW",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 100000,
+    "total": 100000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "invoice": 3815,
+    "payment": "Efectivo"
   }
 ]
