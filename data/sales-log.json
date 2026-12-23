@@ -4739,5 +4739,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-23T22:18:34.513Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CAMISETA VOLCANO NEGRA SAPO EN BICI",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 70000,
+    "total": 70000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
