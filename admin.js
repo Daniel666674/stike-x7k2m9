@@ -34,6 +34,23 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const backoffMs = attempt => [0, 400, 900, 1800, 3200][attempt] || 4000;
 const money = n => "$" + Math.round(n || 0).toLocaleString("es-CO");
 
+/* Precio de una venta: pesos enteros. Los campos de precio de venta son de
+   TEXTO (no type=number) a proposito: en Colombia se teclea "45.500" y un
+   campo numerico lo lee como 45,5 (y se vendia a $45). Aca solo cuentan los
+   digitos y el campo muestra los puntos de miles mientras se escribe. */
+function parsePesos(v) {
+  const d = String(v == null ? "" : v).replace(/\D/g, "");
+  return d ? parseInt(d, 10) : null;
+}
+const fmtPesos = n => String(Math.round(n || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+function formatPesosInput(el) {
+  const fromEnd = el.value.length - (el.selectionStart == null ? el.value.length : el.selectionStart);
+  const n = parsePesos(el.value);
+  el.value = n == null ? "" : fmtPesos(n);
+  const pos = Math.max(0, el.value.length - fromEnd);
+  try { el.setSelectionRange(pos, pos); } catch (e) { /* tipos de input sin cursor */ }
+}
+
 /* ============================== CRASH BANNER =============================
    Si algo revienta (un error de red raro, un bug), que se vea en pantalla
    en vez de dejar la app muerta en silencio (botones que "no hacen nada").
@@ -1883,16 +1900,72 @@ function deleteFromEditor() {
 }
 
 /* ============================== VENTAS ===================================== */
+/* ---- Precio de la venta: el de lista viene del catalogo, pero quien vende
+   puede cambiarlo para ESTA venta (descuento, regateo, precio de amigo). El
+   catalogo y el precio de la tienda online NO cambian: solo queda anotado en
+   el historial el precio vendido y, si es distinto, el de lista. ---- */
+function renderPriceHint(prefix, listPrice) {
+  const el = $(`#${prefix}-price`), hint = $(`#${prefix}-price-hint`);
+  if (!el || !hint) return;
+  const n = parsePesos(el.value);
+  if (n == null) { hint.style.color = "var(--bad)"; hint.textContent = `Escribe el precio de venta (precio de lista: ${money(listPrice)}).`; return; }
+  if (n === listPrice) { hint.style.color = ""; hint.textContent = `Precio de lista: ${money(listPrice)}. Puedes cambiarlo para esta venta.`; return; }
+  const diff = n - listPrice, pct = listPrice > 0 ? Math.round(Math.abs(diff) / listPrice * 100) : 0;
+  hint.style.color = "var(--warn)";
+  hint.innerHTML = `Precio de lista ${money(listPrice)} → esta venta a <b>${money(n)}</b> <span style="white-space:nowrap">(${diff < 0 ? "−" : "+"}${money(Math.abs(diff))}${listPrice > 0 ? `, ${pct} %` : ""})</span>. Solo cambia esta venta, no el precio de la tienda. <a href="#" data-price-reset="${prefix}">Volver al precio de lista</a>`;
+}
+/* Pone el precio de lista en el campo y lo marca como "no editado". */
+function setPriceField(prefix, listPrice) {
+  const el = $(`#${prefix}-price`);
+  if (!el) return;
+  el.value = fmtPesos(listPrice);
+  el.dataset.edited = "";
+  renderPriceHint(prefix, listPrice);
+}
+/* Lo que el usuario teclea en un campo de precio de venta. */
+function wirePriceField(prefix, getList, after) {
+  const el = $(`#${prefix}-price`), hint = $(`#${prefix}-price-hint`);
+  el.addEventListener("input", () => {
+    formatPesosInput(el);
+    el.dataset.edited = "1";
+    renderPriceHint(prefix, getList());
+    if (after) after();
+  });
+  hint.addEventListener("click", e => {
+    if (!e.target.closest("[data-price-reset]")) return;
+    e.preventDefault();
+    setPriceField(prefix, getList());
+    if (after) after();
+  });
+}
+function saleFormList() {
+  const p = workingCatalog.find(x => x.slug === $("#sale-product").value);
+  if (!p) return 0;
+  return stikePriceFor(p, p.sizes && p.sizes.length ? $("#sale-size").value : null, p.colors && p.colors.length ? $("#sale-color").value : null);
+}
+
 function populateSaleProductSelect() {
   const sel = $("#sale-product");
   const prev = sel.value;
+  // Esta funcion se vuelve a ejecutar sola (llega una venta online, se
+  // refresca el stock...). Lo que la persona ya eligio/escribio en el
+  // formulario NO se puede perder: antes el precio tecleado volvia al de lista.
+  const keep = prev ? { size: $("#sale-size").value, color: $("#sale-color").value, price: $("#sale-price").value, edited: $("#sale-price").dataset.edited === "1" } : null;
   /* Sin producto elegido de entrada: antes quedaba el primero de la lista y una venta
      "al apuro" se registraba sobre un producto que nadie busco. El buscador de arriba
      (y Ctrl+K) es la forma rapida de elegirlo. */
   sel.innerHTML = `<option value="">— Elige un producto (usa el buscador de arriba) —</option>` +
     workingCatalog.filter(p => p.published !== false).map(p => `<option value="${p.slug}">${p.n} (${p.sku})</option>`).join("");
   if (prev && workingCatalog.some(p => p.slug === prev)) sel.value = prev;
+  const same = !!prev && sel.value === prev;
   onSaleProductChange();
+  if (!same) return;
+  const pick = (id, v) => { const s = $(id); if (v && [...s.options].some(o => o.value === v && !o.disabled)) s.value = v; };
+  pick("#sale-size", keep.size);
+  pick("#sale-color", keep.color);
+  updateSaleStockHint();
+  if (keep.edited) { $("#sale-price").value = keep.price; $("#sale-price").dataset.edited = "1"; renderPriceHint("sale", saleFormList()); }
+  else setPriceField("sale", saleFormList());
 }
 function onSaleProductChange() {
   const p = workingCatalog.find(x => x.slug === $("#sale-product").value);
@@ -1901,8 +1974,8 @@ function onSaleProductChange() {
   colorField.style.display = p && p.colors ? "" : "none";
   if (p && p.sizes) $("#sale-size").innerHTML = p.sizes.map(s => `<option value="${escAttr(s.v)}" ${s.u <= 0 ? "disabled" : ""}>${s.v} (${s.u} disp.)</option>`).join("");
   if (p && p.colors) $("#sale-color").innerHTML = p.colors.map(c => `<option value="${escAttr(c.v)}" ${c.u <= 0 ? "disabled" : ""}>${c.v} (${c.u} disp.)</option>`).join("");
-  if (p) $("#sale-price").value = stikePriceFor(p, p.sizes && p.sizes[0] ? $("#sale-size").value : null, p.colors && p.colors[0] ? $("#sale-color").value : null);
-  else $("#sale-price").value = "";
+  if (p) setPriceField("sale", stikePriceFor(p, p.sizes && p.sizes[0] ? $("#sale-size").value : null, p.colors && p.colors[0] ? $("#sale-color").value : null));
+  else { $("#sale-price").value = ""; $("#sale-price").dataset.edited = ""; $("#sale-price-hint").textContent = ""; }
   renderSalePicked(p);
   updateSaleStockHint();
 }
@@ -1989,12 +2062,20 @@ async function applySale(p, opts) {
   const size = (p.sizes && p.sizes.length) ? (opts.size || null) : null;
   const color = (p.colors && p.colors.length) ? (opts.color || null) : null;
   const qty = Math.max(1, parseInt(opts.qty) || 1);
-  const unitPrice = Math.max(0, parseInt(opts.unitPrice) || p.price);
+  const listPrice = stikePriceFor(p, size, color);
+  const unitPrice = parsePesos(opts.unitPrice);
+  // Antes un precio vacio o 0 se cambiaba en silencio por el de lista.
+  if (unitPrice == null) { alert("Escribe el precio de esta venta."); return false; }
   const stock = stikeStockFor(p, size || undefined, color || undefined);
   if (stock != null && qty > stock) { alert(`Solo hay ${stock} unidades disponibles para esa combinación.`); return false; }
+  // Red de seguridad contra errores de digitacion (45 en vez de 45.000, un cero de mas).
+  if (listPrice > 0 && (unitPrice < listPrice * 0.5 || unitPrice > listPrice * 2)) {
+    if (!confirm(`Ojo: vas a vender "${p.n}" a ${money(unitPrice)} y el precio de lista es ${money(listPrice)}.\n\n¿Registrar la venta con ese precio?`)) return false;
+  }
 
   const discount = opts.customer ? Math.min(unitPrice * qty, opts.customer.discount || 0) : 0;
   const entry = { ts: new Date().toISOString(), slug: p.slug, name: p.n, size: size || null, color: color || null, qty, unitPrice, total: unitPrice * qty - discount, admin: session.email, source: "tienda" };
+  if (unitPrice !== listPrice) entry.listPrice = listPrice;   // queda a la vista que el precio se cambio en el mostrador
   if (discount) entry.discount = discount;
 
   saleInFlight = true;
@@ -2026,6 +2107,7 @@ async function applySale(p, opts) {
     saleInFlight = false;
     setPublishing(false);
   }
+  if (opts.fromForm) $("#sale-price").dataset.edited = "";   // venta hecha: el siguiente cliente arranca con el precio de lista
   renderSalesTab();
   renderKpis();
   renderProductGrid();
@@ -2089,6 +2171,7 @@ async function registrarVenta() {
     color: p.colors ? $("#sale-color").value : null,
     qty: $("#sale-qty").value,
     unitPrice: $("#sale-price").value,
+    fromForm: true,
     customer, invWin,
   });
   if (!ok && invWin) invWin.close();
@@ -2193,7 +2276,7 @@ function closeOffCatalog(reset) {
 /* Total en vivo y, si lo escrito se parece a algo que SI esta en la pagina, un aviso: asi no se vende por aqui algo
    que tiene stock y se queda sin descontar. */
 function refreshOffCatalog() {
-  const qty = parseInt($("#offcat-qty").value, 10) || 0, price = parseInt($("#offcat-price").value, 10) || 0;
+  const qty = parseInt($("#offcat-qty").value, 10) || 0, price = parsePesos($("#offcat-price").value) || 0;
   $("#offcat-total").textContent = money(Math.max(0, qty * price));
   /* Ganancia en vivo: solo para quien ve costos y solo con un costo válido; ya con el descuento de la factura si hay uno. */
   const mEl = $("#offcat-margin"), cost = seesFinance() ? parseCostField($("#offcat-cost").value) : null;
@@ -2214,7 +2297,7 @@ function refreshOffCatalog() {
 }
 async function registrarVentaFuera() {
   const name = cleanSaleName($("#offcat-name").value);
-  const qty = parseInt($("#offcat-qty").value, 10), unitPrice = parseInt($("#offcat-price").value, 10);
+  const qty = parseInt($("#offcat-qty").value, 10), unitPrice = parsePesos($("#offcat-price").value);
   const unitCost = seesFinance() ? parseCostField($("#offcat-cost").value) : null;
   const bad = offCatalogCheck(name, qty, unitPrice, unitCost);
   if (bad) { setOffcatMsg(bad.text); $("#" + bad.field).focus(); return; }
@@ -2260,7 +2343,7 @@ function saleEditValues(sale) {
   const off = !!sale.offCatalog, costOn = off && seesFinance();
   const curCost = hasUnitCost(sale) ? Number(sale.unitCost) : null;
   const unitCost = costOn ? parseCostField($("#se-cost").value) : curCost;
-  const unitPrice = parseInt($("#se-price").value, 10);
+  const unitPrice = parsePesos($("#se-price").value);
   const qty = off ? parseInt($("#se-qty").value, 10) : Number(sale.qty);
   const name = off ? cleanSaleName($("#se-name").value) : (sale.name || "");
   let error = "";
@@ -2282,7 +2365,7 @@ function openSaleEdit(sale) {
       ? `<div class="field"><label for="se-name">Producto</label><input id="se-name" type="text" maxlength="120" value="${attr(sale.name || "")}" autocomplete="off"></div>
          <div class="field"><label for="se-qty">Cantidad</label><input id="se-qty" type="number" min="1" max="${SALE_MAX_QTY}" value="${Number(sale.qty) || 1}"></div>`
       : `<p class="hint muted" style="margin:0 0 10px">Aquí se corrige solo el precio. La cantidad (<b>${Number(sale.qty) || 1}</b>) y el producto no se pueden cambiar porque ya se descontó el stock.</p>`}
-    <div class="field"><label for="se-price">Precio unitario (COP)</label><input id="se-price" type="number" min="1" step="1" value="${Math.round(Number(sale.unitPrice) || 0)}"></div>
+    <div class="field"><label for="se-price">Precio unitario (COP)</label><input id="se-price" type="text" inputmode="numeric" autocomplete="off" value="${fmtPesos(Number(sale.unitPrice) || 0)}"></div>
     ${costOn ? `<div class="field"><label for="se-cost">Costo unitario (COP)</label><input id="se-cost" type="number" min="0" step="1" inputmode="numeric" placeholder="Opcional: lo que te costó" value="${hasUnitCost(sale) ? Math.round(Number(sale.unitCost)) : ""}"><p class="hint">Con el costo se calcula la ganancia y el margen. Déjalo vacío si no lo sabes.</p></div>` : ""}
     ${sale.discount ? `<p class="hint muted" style="margin:0 0 8px">Esta venta tiene un descuento de ${escHtml(money(sale.discount))}; se mantiene.</p>` : ""}
     <p class="sale-edit-diff" id="se-diff"></p>
@@ -2298,7 +2381,7 @@ function openSaleEdit(sale) {
     $("#se-save").disabled = !v.changed;
     const m = $("#se-msg"); m.textContent = v.error; m.hidden = !v.error;
   };
-  ["#se-price", "#se-qty", "#se-name", "#se-cost"].forEach(sel => { const el = $(sel); if (el) el.addEventListener("input", refresh); });
+  ["#se-price", "#se-qty", "#se-name", "#se-cost"].forEach(sel => { const el = $(sel); if (el) el.addEventListener("input", () => { if (sel === "#se-price") formatPesosInput(el); refresh(); }); });
   $("#se-cancel").addEventListener("click", () => openSaleDetail(sale));
   $("#se-save").addEventListener("click", () => {
     const v = saleEditValues(sale);
@@ -2407,8 +2490,9 @@ function renderQuickSale() {
     ${colors.length ? `<div class="field"><label>Color</label><select id="qs-color">${colors.map(c => opt(c, "agotado")).join("")}</select></div>` : ""}
     <div class="grid-2">
       <div class="field"><label>Cantidad</label><input id="qs-qty" type="number" min="1" value="1"></div>
-      <div class="field"><label>Precio unitario</label><input id="qs-price" type="number" min="0" step="1000" value="${p.price}"></div>
+      <div class="field"><label>Precio de esta venta (COP)</label><input id="qs-price" type="text" inputmode="numeric" autocomplete="off" placeholder="Ej: 45.500"></div>
     </div>
+    <p class="hint muted" id="qs-price-hint"></p>
     <p class="hint muted" id="qs-stock"></p>
     ${customerFieldsHtml("qs")}
     <div class="qs-total"><span class="muted">Total</span><b id="qs-total">${money(p.price)}</b></div>
@@ -2417,15 +2501,16 @@ function renderQuickSale() {
       <button class="btn cyan" id="qs-confirm" style="flex:2">Registrar venta</button>
     </div>`;
 
-  ["#qs-size", "#qs-color", "#qs-qty", "#qs-price", "#qs-c-disc", "#qs-inv"].forEach(sel => {
+  const qsList = () => stikePriceFor(p, $("#qs-size") ? $("#qs-size").value : null, $("#qs-color") ? $("#qs-color").value : null);
+  wirePriceField("qs", qsList, refreshQuickSale);   // formatea, marca "editado" y muestra lista vs. venta
+  ["#qs-size", "#qs-color", "#qs-qty", "#qs-c-disc", "#qs-inv"].forEach(sel => {
     const el = $(sel);
     if (el) { el.addEventListener("change", refreshQuickSale); el.addEventListener("input", refreshQuickSale); }
   });
   ["#qs-size", "#qs-color"].forEach(sel => {
     const el = $(sel);
     if (el) el.addEventListener("change", () => {
-      const sz = $("#qs-size") ? $("#qs-size").value : null, co = $("#qs-color") ? $("#qs-color").value : null;
-      $("#qs-price").value = stikePriceFor(p, sz, co);   // el precio sigue a la opcion elegida
+      setPriceField("qs", qsList());   // al cambiar talla/color el precio vuelve al de esa opcion
       refreshQuickSale();
     });
   });
@@ -2433,7 +2518,7 @@ function renderQuickSale() {
   $("#qs-cancel").addEventListener("click", closeQuickSale);
   $("#qs-confirm").addEventListener("click", confirmQuickSale);
   disableAutofill($("#sale-modal"));
-  $("#qs-price").value = stikePriceFor(p, $("#qs-size") ? $("#qs-size").value : null, $("#qs-color") ? $("#qs-color").value : null);
+  setPriceField("qs", qsList());
   refreshQuickSale();
 }
 
@@ -2448,7 +2533,7 @@ function refreshQuickSale() {
   if (stock != null && qty > stock) { qty = Math.max(1, stock); qtyEl.value = qty; }  // nunca dejar pedir mas de lo que hay
   if (stock != null) qtyEl.max = Math.max(1, stock);
 
-  const unitPrice = Math.max(0, parseInt($("#qs-price").value) || 0);
+  const unitPrice = parsePesos($("#qs-price").value) || 0;
   const disc = ($("#qs-inv") && $("#qs-inv").checked) ? Math.max(0, parseInt(($("#qs-c-disc") || {}).value) || 0) : 0;
   $("#qs-total").textContent = money(Math.max(0, unitPrice * qty - disc));
   $("#qs-stock").textContent = stock == null ? "" :
@@ -2601,11 +2686,19 @@ function renderSalesHistory() {
   $("#sales-tbody").innerHTML = rows.slice(0, 200).map((s, i) => `
     <tr data-sale-idx="${i}" style="cursor:pointer" title="Ver detalle">
       <td>${new Date(s.ts).toLocaleString("es-CO")}</td><td><div class="sale-prod">${saleThumbHtml(s)}<span>${hl(s.name || s.slug)}${saleTagsHtml(s)}</span></div></td>
-      <td>${hl([s.size, s.color].filter(Boolean).join(" / ")) || "—"}</td><td>${s.qty}</td><td>${money(s.total)}</td><td>${hl(s.admin || "")}</td></tr>`).join("")
+      <td>${hl([s.size, s.color].filter(Boolean).join(" / ")) || "—"}</td><td>${s.qty}</td><td>${money(s.total)}${priceChangedMark(s)}</td><td>${hl(s.admin || "")}</td></tr>`).join("")
     || `<tr><td colspan="6" class="muted" style="padding:16px;text-align:center">${all ? `No hay ventas que coincidan${words.length ? ` con «${escHtml(q.trim())}»` : ""}.` : "Sin ventas registradas."}</td></tr>`;
   $("#sales-tbody").querySelectorAll("tr[data-sale-idx]").forEach(tr => {
     tr.addEventListener("click", () => openSaleDetail(rows[Number(tr.getAttribute("data-sale-idx"))]));
   });
+}
+
+/* Marca en el historial las ventas cuyo precio se cambio en el mostrador
+   (la entrada trae listPrice solo cuando es distinto al unitPrice vendido). */
+function priceChangedMark(s) {
+  if (s.listPrice == null || s.listPrice === s.unitPrice) return "";
+  const diff = s.unitPrice - s.listPrice;
+  return ` <span title="Precio de lista ${money(s.listPrice)}; vendido a ${money(s.unitPrice)} c/u" style="color:var(--warn);font-size:12px;white-space:nowrap">✎ precio ${diff < 0 ? "bajó" : "subió"}</span>`;
 }
 
 /* Telefono del cliente en formato de WhatsApp (57 + 10 digitos), o null si no se puede saber con seguridad (igual que stike_wa_phone
@@ -2639,7 +2732,8 @@ function openSaleDetail(sale) {
     ["Producto", sale.name || sale.slug],
     variant && ["Variante", variant],
     ["Cantidad", sale.qty],
-    ["Precio unitario", money(sale.unitPrice)],
+    sale.listPrice != null && sale.listPrice !== sale.unitPrice && ["Precio de lista", money(sale.listPrice)],
+    ["Precio unitario" + (sale.listPrice != null && sale.listPrice !== sale.unitPrice ? " (cambiado en la venta)" : ""), money(sale.unitPrice)],
     ["Total", money(sale.total)],
     sale.discount && ["Descuento", money(sale.discount)],
     ...costRows,
@@ -4563,17 +4657,17 @@ $("#btn-import").addEventListener("click", () => $("#import-file").click());
 $("#import-file").addEventListener("change", e => { const f = e.target.files[0]; if (f) importFile(f); e.target.value = ""; });
 $("#sale-product").addEventListener("change", onSaleProductChange);
 function updateSalePrice() {
-  const p = workingCatalog.find(x => x.slug === $("#sale-product").value);
-  if (!p) return;
-  $("#sale-price").value = stikePriceFor(p, p.sizes ? $("#sale-size").value : null, p.colors ? $("#sale-color").value : null);
+  if (!workingCatalog.find(x => x.slug === $("#sale-product").value)) return;
+  setPriceField("sale", saleFormList());   // al cambiar talla/color el precio vuelve al de esa opcion
 }
+wirePriceField("sale", saleFormList);
 $("#sale-size").addEventListener("change", () => { updateSalePrice(); updateSaleStockHint(); });
 $("#sale-color").addEventListener("change", () => { updateSalePrice(); updateSaleStockHint(); });
 $("#btn-registrar-venta").addEventListener("click", registrarVenta);
 $("#offcat-open").addEventListener("click", () => openOffCatalog());
 $("#offcat-close").addEventListener("click", () => closeOffCatalog(false));
 $("#btn-registrar-offcat").addEventListener("click", registrarVentaFuera);
-["#offcat-name", "#offcat-qty", "#offcat-price", "#offcat-cost"].forEach(sel => $(sel).addEventListener("input", () => { setOffcatMsg(""); refreshOffCatalog(); }));
+["#offcat-name", "#offcat-qty", "#offcat-price", "#offcat-cost"].forEach(sel => $(sel).addEventListener("input", () => { if (sel === "#offcat-price") formatPesosInput($(sel)); setOffcatMsg(""); refreshOffCatalog(); }));
 $("#btn-save-content").addEventListener("click", saveSiteContent);
 $("#editor-overlay").addEventListener("click", e => { if (e.target.id === "editor-overlay") closeEditor(); });
 $("#sale-overlay").addEventListener("click", e => { if (e.target.id === "sale-overlay") closeQuickSale(); });

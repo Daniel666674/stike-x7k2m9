@@ -957,9 +957,10 @@ body.role-editor #btn-notif,body.role-editor #btn-test-sound,body.role-editor [d
         </div>
         <div class="row3">
           <div class="field"><label>Cantidad</label><input id="sale-qty" type="number" min="1" value="1"></div>
-          <div class="field"><label>Precio unitario (COP)</label><input id="sale-price" type="number" min="0" step="1000"></div>
+          <div class="field"><label>Precio de esta venta (COP)</label><input id="sale-price" type="text" inputmode="numeric" autocomplete="off" placeholder="Ej: 45.500"></div>
           <div class="field" style="display:flex;align-items:flex-end"><button class="btn cyan" id="btn-registrar-venta" style="width:100%">Registrar venta</button></div>
         </div>
+        <p class="hint muted" id="sale-price-hint"></p>
         <p class="hint muted" id="sale-stock-hint"></p>
         </div>
         <p class="offcat-link" id="offcat-link">¿El producto no está en la página? <button type="button" class="linkbtn" id="offcat-open">Registrar una venta de otro producto</button></p>
@@ -969,7 +970,7 @@ body.role-editor #btn-notif,body.role-editor #btn-test-sound,body.role-editor [d
           <div class="offcat-grid">
             <div class="field"><label for="offcat-name">¿Qué se vendió?</label><input id="offcat-name" type="text" maxlength="120" placeholder="Ej. Cadena usada, pedales, mano de obra…" autocomplete="off" autocorrect="off" spellcheck="false" data-lpignore="true" data-1p-ignore></div>
             <div class="field"><label for="offcat-qty">Cantidad</label><input id="offcat-qty" type="number" min="1" max="999" value="1"></div>
-            <div class="field"><label for="offcat-price">Precio unitario (COP)</label><input id="offcat-price" type="number" min="1" step="1000"></div>
+            <div class="field"><label for="offcat-price">Precio unitario (COP)</label><input id="offcat-price" type="text" inputmode="numeric" autocomplete="off" placeholder="Ej: 45.500"></div>
             <div class="field" id="offcat-cost-field" hidden><label for="offcat-cost">Costo unitario (COP)</label><input id="offcat-cost" type="number" min="0" step="1000" inputmode="numeric" placeholder="Opcional: lo que te costó"></div>
           </div>
           <p class="hint offcat-costhint" id="offcat-cost-hint" hidden>El costo es lo que te costó cada unidad a ti. Con él se calcula la ganancia y el margen; solo lo ven el dueño y la administración. Si no lo sabes ahora, déjalo vacío: lo agregas después en «Corregir venta».</p>
@@ -1120,7 +1121,7 @@ body.role-editor #btn-notif,body.role-editor #btn-test-sound,body.role-editor [d
 <script src="assets/js/photo-editor.js?v=6f906ace"></script>
 <script src="assets/js/select-search.js?v=6e44a6b1"></script>
 <script src="assets/js/video-tools.js?v=aaa2b1fa"></script>
-<script src="admin.js?v=31"></script>
+<script src="admin.js?v=32"></script>
 <script>
   // Service worker propio del panel: solo cachea el logo del shell, nunca
   // admin.html/admin.js (ver admin-sw.js).

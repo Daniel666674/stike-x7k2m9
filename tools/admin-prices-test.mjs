@@ -34,8 +34,8 @@ await page.locator("#ed-save").click(); await page.waitForTimeout(300);
 // venta
 await page.locator('[data-panel="ventas"]').click(); await page.waitForTimeout(200);
 await page.selectOption("#sale-product", "timon-fiend-reynolds"); await page.waitForTimeout(200);
-t("venta: color negro -> $350.000", await page.locator("#sale-price").inputValue() === "350000", await page.locator("#sale-price").inputValue());
+t("venta: color negro -> $350.000", (await page.locator("#sale-price").inputValue()).replace(/\D/g, "") === "350000", await page.locator("#sale-price").inputValue());
 await page.selectOption("#sale-color", "Cromado"); await page.waitForTimeout(150);
-t("venta: al elegir cromado el precio pasa a 400000", await page.locator("#sale-price").inputValue() === "400000", await page.locator("#sale-price").inputValue());
+t("venta: al elegir cromado el precio pasa a 400000", (await page.locator("#sale-price").inputValue()).replace(/\D/g, "") === "400000", await page.locator("#sale-price").inputValue());
 t("sin errores JS", errs.length === 0, errs.join("|"));
 await br.close(); process.exit(fail ? 1 : 0);

@@ -85,7 +85,7 @@ console.log("\nCorregir el precio de una venta ya registrada");
   await page.waitForSelector("#confirm-modal .sale-prod");
   await page.click("#sd-edit"); await page.waitForSelector("#se-price"); await wait(120);   // el panel enfoca el precio a los 30 ms: se espera para no competir con él
   const m0 = await page.locator("#confirm-modal").innerText();
-  t("el formulario trae el precio actual y explica que de una venta del catálogo solo se corrige el precio (la cantidad ya descontó stock)", (await page.locator("#se-price").inputValue()) === "150000" && /solo el precio/.test(m0) && /ya se descontó el stock/.test(m0) && (await page.locator("#se-qty").count()) === 0, m0);
+  t("el formulario trae el precio actual y explica que de una venta del catálogo solo se corrige el precio (la cantidad ya descontó stock)", (await page.locator("#se-price").inputValue()).replace(/\D/g, "") === "150000" && /solo el precio/.test(m0) && /ya se descontó el stock/.test(m0) && (await page.locator("#se-qty").count()) === 0, m0);
   t("«Guardar corrección» está apagado mientras no se cambie nada", await page.locator("#se-save").isDisabled());
   await page.fill("#se-price", "0");
   t("un precio de 0 se rechaza con un mensaje claro", /más de \$0/.test(await page.locator("#se-msg").innerText()) && await page.locator("#se-save").isDisabled());
