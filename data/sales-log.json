@@ -4817,5 +4817,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-23T22:50:19.084Z",
+    "slug": "fuera-de-catalogo",
+    "name": "ERRADIADA",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 20000,
+    "total": 20000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
