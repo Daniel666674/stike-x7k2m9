@@ -4688,5 +4688,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-23T17:49:26.384Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GRIPS ONE TRAIL CAFES",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 16000,
+    "total": 16000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
