@@ -5023,5 +5023,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-24T20:39:42.652Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CAMIBUSO 13MX NEGRO TALLA S",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 65000,
+    "total": 65000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
