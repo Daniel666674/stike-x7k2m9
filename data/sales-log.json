@@ -5036,5 +5036,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-24T21:11:25.367Z",
+    "slug": "fuera-de-catalogo",
+    "name": "TENEDOR ODYSSEY R15 COLOR NEGRO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 780000,
+    "total": 780000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
