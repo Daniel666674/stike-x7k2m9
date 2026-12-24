@@ -5127,5 +5127,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-24T22:38:29.459Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CHAQUETA MARCA XL LOGO NIKE GRIS VERDE PETROLEO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 110000,
+    "total": 110000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
