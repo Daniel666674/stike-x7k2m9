@@ -4945,5 +4945,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-24T20:03:14.415Z",
+    "slug": "fuera-de-catalogo",
+    "name": "ARO DORADO STL",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 45000,
+    "total": 45000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
