@@ -4894,5 +4894,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-24T17:52:07.157Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CENTRADA",
+    "size": null,
+    "color": null,
+    "qty": 2,
+    "unitPrice": 5000,
+    "total": 10000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
