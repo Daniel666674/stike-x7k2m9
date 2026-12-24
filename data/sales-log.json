@@ -4881,5 +4881,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-24T17:51:32.678Z",
+    "slug": "fuera-de-catalogo",
+    "name": "NEUMATICO KENDA 20",
+    "size": null,
+    "color": null,
+    "qty": 2,
+    "unitPrice": 24000,
+    "total": 48000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
