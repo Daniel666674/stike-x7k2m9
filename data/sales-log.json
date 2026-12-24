@@ -4984,5 +4984,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-24T20:04:43.092Z",
+    "slug": "fuera-de-catalogo",
+    "name": "TENNIS FADE HATE MID 39 NEGRO/BLANCO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 170000,
+    "total": 170000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
