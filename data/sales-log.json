@@ -4971,5 +4971,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-24T20:04:15.447Z",
+    "slug": "fuera-de-catalogo",
+    "name": "PANTALON MICOS JEAN AZUL TALLA 30",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 90000,
+    "total": 90000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
