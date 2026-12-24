@@ -5010,5 +5010,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-24T20:39:02.006Z",
+    "slug": "fuera-de-catalogo",
+    "name": "BICICLETA PIRAÑA VERDE",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 850000,
+    "total": 850000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
