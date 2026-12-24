@@ -5101,5 +5101,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-24T22:36:49.824Z",
+    "slug": "fuera-de-catalogo",
+    "name": "PANTALON MICOS JEAN NEGRO TALLA 32",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 85000,
+    "total": 85000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
