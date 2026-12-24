@@ -5140,5 +5140,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-24T22:59:51.270Z",
+    "slug": "fuera-de-catalogo",
+    "name": "ZAPATOS FADE CAFES SPLIT 39",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 180000,
+    "total": 180000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
