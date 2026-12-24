@@ -4932,5 +4932,18 @@
     "total": 130000,
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda"
+  },
+  {
+    "ts": "2026-12-24T17:55:07.914Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CAMISETA NEGRA XL LOGO VANS LOVO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 50000,
+    "total": 50000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
