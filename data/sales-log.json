@@ -5114,5 +5114,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-24T22:37:15.155Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CHAQUETA MARCA KINK NEGRA / GRIS TALLA M",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 120000,
+    "total": 120000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
