@@ -4856,5 +4856,17 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-24T16:16:24.229Z",
+    "slug": "cadena-fiend-halflink-negra",
+    "name": "Cadena Fiend Halflink Negra",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 120000,
+    "total": 120000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda"
   }
 ]
