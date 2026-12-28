@@ -1,6 +1,6 @@
 # Stike Bike Shop
 
-> Tienda BMX en Bogotá: repuestos, protecciones, ropa y armado de BMX a la medida con asesoría de riders. Vendemos 296 productos de marcas como Fiend, Cult, Odyssey, Total BMX, Mutanty, Decaye, con envíos a toda Colombia y tienda física en Venecia, Bogotá.
+> Tienda BMX en Bogotá: repuestos, protecciones, ropa y armado de BMX a la medida con asesoría de riders. Vendemos 297 productos de marcas como Fiend, Cult, Odyssey, Total BMX, Mutanty, Decaye, con envíos a toda Colombia y tienda física en Venecia, Bogotá.
 
 ## Datos del negocio
 - Nombre: Stike Bike Shop (también "Stike")
@@ -34,7 +34,7 @@
 - [Cadenas](https://stikebikeshop.com/categoria/cadenas.html): 6 productos desde $80.000
 - [Manzana Delantera](https://stikebikeshop.com/categoria/manzana-delantera.html): 1 producto desde $95.000
 - [Manzana Trasera](https://stikebikeshop.com/categoria/manzana-trasera.html): 14 productos desde $25.000
-- [Rines](https://stikebikeshop.com/categoria/rines.html): 4 productos desde $14.000
+- [Rines](https://stikebikeshop.com/categoria/rines.html): 5 productos desde $14.000
 - [Llantas](https://stikebikeshop.com/categoria/llantas.html): 12 productos desde $12.000
 - [Pedales](https://stikebikeshop.com/categoria/pedales.html): 10 productos desde $73.000
 - [Sillas y Postes](https://stikebikeshop.com/categoria/sillas-y-postes.html): 19 productos desde $45.000
