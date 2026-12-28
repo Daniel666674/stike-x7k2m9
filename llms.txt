@@ -1,6 +1,6 @@
 # Stike Bike Shop
 
-> Tienda BMX en Bogotá: repuestos, protecciones, ropa y armado de BMX a la medida con asesoría de riders. Vendemos 303 productos de marcas como Fiend, Cult, Odyssey, Total BMX, Mutanty, Decaye, con envíos a toda Colombia y tienda física en Venecia, Bogotá.
+> Tienda BMX en Bogotá: repuestos, protecciones, ropa y armado de BMX a la medida con asesoría de riders. Vendemos 302 productos de marcas como Fiend, Cult, Odyssey, Total BMX, Mutanty, Decaye, con envíos a toda Colombia y tienda física en Venecia, Bogotá.
 
 ## Datos del negocio
 - Nombre: Stike Bike Shop (también "Stike")
@@ -34,7 +34,7 @@
 - [Cadenas](https://stikebikeshop.com/categoria/cadenas.html): 6 productos desde $80.000
 - [Manzana Delantera](https://stikebikeshop.com/categoria/manzana-delantera.html): 1 producto desde $95.000
 - [Manzana Trasera](https://stikebikeshop.com/categoria/manzana-trasera.html): 14 productos desde $25.000
-- [Rines](https://stikebikeshop.com/categoria/rines.html): 11 productos desde $14.000
+- [Rines](https://stikebikeshop.com/categoria/rines.html): 10 productos desde $14.000
 - [Llantas](https://stikebikeshop.com/categoria/llantas.html): 12 productos desde $12.000
 - [Pedales](https://stikebikeshop.com/categoria/pedales.html): 10 productos desde $73.000
 - [Sillas y Postes](https://stikebikeshop.com/categoria/sillas-y-postes.html): 19 productos desde $45.000
@@ -89,7 +89,7 @@
 - [Rant](https://stikebikeshop.com/marca/rant.html): 4 productos
 - [Reding Shoes](https://stikebikeshop.com/marca/reding-shoes.html): 8 productos
 - [Shadow](https://stikebikeshop.com/marca/shadow.html): 10 productos
-- [STL](https://stikebikeshop.com/marca/stl.html): 7 productos
+- [STL](https://stikebikeshop.com/marca/stl.html): 6 productos
 - [Stranger](https://stikebikeshop.com/marca/stranger.html): 4 productos
 - [Subrosa](https://stikebikeshop.com/marca/subrosa.html): 3 productos
 - [Sunday](https://stikebikeshop.com/marca/sunday.html): 3 productos
