@@ -9368,54 +9368,6 @@ window.STIKE_PRODUCTS = [
     "published": true
   },
   {
-    "slug": "rin-stl-azul",
-    "sku": "REP-STL-001",
-    "n": "RIN STL AZUL",
-    "brand": "STL",
-    "cat": "repuestos",
-    "sub": "Rines",
-    "spec": [
-      "RINES MARCA STL, EN DIFERENTES COLORES RIN 20"
-    ],
-    "price": 50000,
-    "promo": false,
-    "colors": [
-      {
-        "v": "Azul",
-        "u": 2
-      },
-      {
-        "v": "Verde",
-        "u": 2
-      },
-      {
-        "v": "Morado",
-        "u": 2
-      },
-      {
-        "v": "Rosado",
-        "u": 2
-      },
-      {
-        "v": "Rojo",
-        "u": 2
-      },
-      {
-        "v": "Dorado",
-        "u": 2
-      }
-    ],
-    "combos": null,
-    "imgs": [
-      "assets/img/products/d9f80a7f-62cc-4450-ac1d-89ca6ecbd54c.jpg",
-      "assets/img/products/77ecd21c-f117-4044-9431-e064a9d5eb3e.jpg",
-      "assets/img/products/e2a95214-6021-499d-864f-2c1815a7323f.jpg",
-      "assets/img/products/7e4dabc3-55f3-41b1-bbd4-7732c0fa8691.jpg",
-      "assets/img/products/3063f879-7336-45e1-9986-59febfbe0361.jpg"
-    ],
-    "published": true
-  },
-  {
     "slug": "rin-stl-verde",
     "sku": "REP-STL-002",
     "n": "RIN STL VERDE",
