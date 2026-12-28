@@ -9414,5 +9414,143 @@ window.STIKE_PRODUCTS = [
       "assets/img/products/3063f879-7336-45e1-9986-59febfbe0361.jpg"
     ],
     "published": true
+  },
+  {
+    "slug": "rin-stl-verde",
+    "sku": "REP-STL-002",
+    "n": "RIN STL VERDE",
+    "brand": "STL",
+    "cat": "repuestos",
+    "sub": "Rines",
+    "spec": [
+      "RINES MARCA STL, EN DIFERENTES COLORES RIN 20"
+    ],
+    "price": 50000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/89279302-3211-4d9c-8c05-890cbd78d9ac.jpg",
+      "assets/img/products/eece3f9d-9dea-4812-8f4c-6a08c2cdb607.jpg",
+      "assets/img/products/111717b3-9a7f-4430-822d-9cb486b76fa9.jpg",
+      "assets/img/products/cab419b5-34ca-41ad-8d6a-00e2ed5bc2f9.jpg",
+      "assets/img/products/9f54f406-8f5a-43ec-a537-7e14756d7884.jpg"
+    ],
+    "published": true
+  },
+  {
+    "slug": "rin-stl-rosa",
+    "sku": "REP-STL-003",
+    "n": "RIN STL ROSA",
+    "brand": "STL",
+    "cat": "repuestos",
+    "sub": "Rines",
+    "spec": [
+      "RINES MARCA STL, EN DIFERENTES COLORES RIN 20"
+    ],
+    "price": 50000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/fe98823e-9682-4722-94f5-9e36b5932725.jpg",
+      "assets/img/products/a3f639e3-f2d7-4853-9ac5-82f0421e63f6.jpg",
+      "assets/img/products/658671b7-880f-4296-aaac-2fe892cdd1a7.jpg",
+      "assets/img/products/69bbc559-44ff-4b52-a239-78a183d6f2a2.jpg",
+      "assets/img/products/5db364af-ed1b-4cb5-834d-c6f56dea6866.jpg"
+    ],
+    "published": true
+  },
+  {
+    "slug": "rin-stl-rojo",
+    "sku": "REP-STL-004",
+    "n": "RIN STL ROJO",
+    "brand": "STL",
+    "cat": "repuestos",
+    "sub": "Rines",
+    "spec": [
+      "RINES MARCA STL, EN DIFERENTES COLORES RIN 20"
+    ],
+    "price": 50000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/cdc059e9-9821-4b73-b6d7-b4510203c838.jpg",
+      "assets/img/products/5a1e1c5a-b086-4994-aa50-fa08d0ff9e5e.jpg",
+      "assets/img/products/a0496488-b4b2-4f44-9a8e-fc2f2b7d12e8.jpg",
+      "assets/img/products/56eedd11-947b-4daf-912c-35d3f792092d.jpg",
+      "assets/img/products/636123d2-8a20-46b4-908a-88a54fb8fb42.jpg"
+    ],
+    "published": true
+  },
+  {
+    "slug": "rin-stl-morado",
+    "sku": "REP-STL-005",
+    "n": "RIN STL MORADO",
+    "brand": "STL",
+    "cat": "repuestos",
+    "sub": "Rines",
+    "spec": [
+      "RINES MARCA STL, EN DIFERENTES COLORES RIN 20"
+    ],
+    "price": 50000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/885219c6-2138-4976-b91f-2ce012fc02ba.jpg",
+      "assets/img/products/f3931b4c-591b-4a53-8e76-e1f4eea2d290.jpg",
+      "assets/img/products/41a57695-130c-4a67-812e-05310711d69c.jpg",
+      "assets/img/products/91ddc4b5-1aaf-4a50-a1a9-9d7cc2570331.jpg",
+      "assets/img/products/d2aac6fa-bbab-4587-9a57-a9906fb1fdf0.jpg"
+    ],
+    "published": true
+  },
+  {
+    "slug": "rin-stl-dorado",
+    "sku": "REP-STL-006",
+    "n": "RIN STL DORADO",
+    "brand": "STL",
+    "cat": "repuestos",
+    "sub": "Rines",
+    "spec": [
+      "RINES MARCA STL, EN DIFERENTES COLORES RIN 20"
+    ],
+    "price": 50000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/36754761-e991-4167-a58a-9f6ebb1300ec.jpg",
+      "assets/img/products/42f995fa-0ea5-4925-b821-8e2b24233661.jpg",
+      "assets/img/products/026d7780-9582-47ff-9609-f100177a57ea.jpg",
+      "assets/img/products/ff5a9e47-3b55-4118-a8f5-2829d2950976.jpg",
+      "assets/img/products/59507484-6bd6-43e7-9796-ad8b2680d40b.jpg"
+    ],
+    "published": true
+  },
+  {
+    "slug": "rin-stl-azul-2",
+    "sku": "REP-STL-007",
+    "n": "RIN STL AZUL",
+    "brand": "STL",
+    "cat": "repuestos",
+    "sub": "Rines",
+    "spec": [
+      "RINES MARCA STL, EN DIFERENTES COLORES RIN 20"
+    ],
+    "price": 50000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/856d4437-80a9-4176-b128-df56652f7135.jpg",
+      "assets/img/products/243a8d8d-04bd-4add-832f-8d8578c9e726.jpg",
+      "assets/img/products/6436415e-254f-4e9a-a34c-257850f6d42e.jpg",
+      "assets/img/products/55662beb-5ec4-4c37-81bf-a58add4c9889.jpg",
+      "assets/img/products/944d7670-bc66-41f1-bf59-09aa2b260721.jpg"
+    ],
+    "published": true
   }
 ];
