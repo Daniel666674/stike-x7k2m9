@@ -9589,5 +9589,47 @@ window.STIKE_PRODUCTS = [
       "assets/img/products/7c15332b-e777-4156-a88b-74b5ff65f6bc.jpg"
     ],
     "published": true
+  },
+  {
+    "slug": "coraza-bsd-donnasatreet",
+    "sku": "REP-BSD-007",
+    "n": "CORAZA BSD DONNASATREET",
+    "brand": "BSD",
+    "cat": "repuestos",
+    "sub": "Llantas",
+    "spec": [
+      "Corazas BSD rin 20"
+    ],
+    "price": 1000000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/7c6fdd33-fa49-4b57-8571-78dcafcc21ec.jpg",
+      "assets/img/products/0db642d3-e979-4bbf-9c9b-b32c95d09a87.jpg",
+      "assets/img/products/c6960673-f191-4966-81fa-ea14dbb4c12c.jpg"
+    ],
+    "published": true
+  },
+  {
+    "slug": "coraza-bsd-donnasqueak",
+    "sku": "REP-BSD-008",
+    "n": "CORAZA BSD DONNASQUEAK",
+    "brand": "BSD",
+    "cat": "repuestos",
+    "sub": "Llantas",
+    "spec": [
+      "Corazas BSD rin 20"
+    ],
+    "price": 1000000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/fffebeed-31ae-4b32-a33f-b61016f0e817.jpg",
+      "assets/img/products/8024357f-a6eb-4480-b84d-91ba3e0449ec.jpg",
+      "assets/img/products/455d5a08-d971-437d-ab2d-10ee0fb06de5.jpg"
+    ],
+    "published": true
   }
 ];

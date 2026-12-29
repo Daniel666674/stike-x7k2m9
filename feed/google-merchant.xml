@@ -10713,5 +10713,37 @@
       <g:product_type>Repuestos &gt; Llantas</g:product_type>
       <g:google_product_category>Sporting Goods &gt; Outdoor Recreation &gt; Cycling &gt; Bicycle Parts</g:google_product_category>
     </item>
+    <item>
+      <g:id>REP-BSD-007</g:id>
+      <g:title>CORAZA BSD DONNASATREET</g:title>
+      <g:description>CORAZA BSD DONNASATREET. Corazas BSD rin 20. Lo encuentras en Stike Bike Shop, tu tienda BMX en Bogotá, con envíos a toda Colombia y asesoría de riders.</g:description>
+      <g:link>https://stikebikeshop.com/producto/coraza-bsd-donnasatreet.html</g:link>
+      <g:image_link>https://stikebikeshop.com/assets/img/products/7c6fdd33-fa49-4b57-8571-78dcafcc21ec.jpg</g:image_link>
+      <g:additional_image_link>https://stikebikeshop.com/assets/img/products/0db642d3-e979-4bbf-9c9b-b32c95d09a87.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stikebikeshop.com/assets/img/products/c6960673-f191-4966-81fa-ea14dbb4c12c.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1000000.00 COP</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>BSD</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Repuestos &gt; Llantas</g:product_type>
+      <g:google_product_category>Sporting Goods &gt; Outdoor Recreation &gt; Cycling &gt; Bicycle Parts</g:google_product_category>
+    </item>
+    <item>
+      <g:id>REP-BSD-008</g:id>
+      <g:title>CORAZA BSD DONNASQUEAK</g:title>
+      <g:description>CORAZA BSD DONNASQUEAK. Corazas BSD rin 20. Lo encuentras en Stike Bike Shop, tu tienda BMX en Bogotá, con envíos a toda Colombia y asesoría de riders.</g:description>
+      <g:link>https://stikebikeshop.com/producto/coraza-bsd-donnasqueak.html</g:link>
+      <g:image_link>https://stikebikeshop.com/assets/img/products/fffebeed-31ae-4b32-a33f-b61016f0e817.jpg</g:image_link>
+      <g:additional_image_link>https://stikebikeshop.com/assets/img/products/8024357f-a6eb-4480-b84d-91ba3e0449ec.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stikebikeshop.com/assets/img/products/455d5a08-d971-437d-ab2d-10ee0fb06de5.jpg</g:additional_image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>1000000.00 COP</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>BSD</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>Repuestos &gt; Llantas</g:product_type>
+      <g:google_product_category>Sporting Goods &gt; Outdoor Recreation &gt; Cycling &gt; Bicycle Parts</g:google_product_category>
+    </item>
   </channel>
 </rss>
