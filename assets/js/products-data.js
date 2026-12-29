@@ -9504,5 +9504,89 @@ window.STIKE_PRODUCTS = [
       "assets/img/products/944d7670-bc66-41f1-bf59-09aa2b260721.jpg"
     ],
     "published": true
+  },
+  {
+    "slug": "coraza-innova-pro-azul",
+    "sku": "REP-INN-004",
+    "n": "CORAZA INNOVA PRO AZUL",
+    "brand": "Innova",
+    "cat": "repuestos",
+    "sub": "Llantas",
+    "spec": [
+      "corazas inova pro rin 20"
+    ],
+    "price": 1000000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/b0e3f65c-ef1a-4e9c-8d8a-d7cccc5e981b.jpg",
+      "assets/img/products/7f087bdc-ff22-43f8-b333-bfda91828152.jpg",
+      "assets/img/products/99ca87e9-133d-4d7f-8ac4-d50fb9932820.jpg"
+    ],
+    "published": true
+  },
+  {
+    "slug": "coraza-innova-pro-cafe",
+    "sku": "REP-INN-005",
+    "n": "CORAZA INNOVA PRO CAFE",
+    "brand": "Innova",
+    "cat": "repuestos",
+    "sub": "Llantas",
+    "spec": [
+      "corazas inova pro rin 20"
+    ],
+    "price": 1000000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/e4db82a0-7e92-48a9-b1ef-804a63323de9.jpg",
+      "assets/img/products/68ecd806-aded-4660-990a-cf1d8f80c55c.jpg",
+      "assets/img/products/a1d64275-4ab5-43df-89e9-9b0843e4b9b9.jpg"
+    ],
+    "published": true
+  },
+  {
+    "slug": "coraza-innova-pro-gris",
+    "sku": "REP-INN-006",
+    "n": "CORAZA INNOVA PRO GRIS",
+    "brand": "Innova",
+    "cat": "repuestos",
+    "sub": "Llantas",
+    "spec": [
+      "corazas inova pro rin 20"
+    ],
+    "price": 10000000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/a2b13a7e-6e9d-4b94-ba03-5a0798cee4b7.jpg",
+      "assets/img/products/a47ff99d-868c-4eb0-970b-c626f98446ea.jpg",
+      "assets/img/products/38d02d7c-bc6f-47eb-86c4-70df6c886f23.jpg"
+    ],
+    "published": true
+  },
+  {
+    "slug": "coraza-innova-j-box",
+    "sku": "REP-INN-007",
+    "n": "CORAZA INNOVA J BOX",
+    "brand": "Innova",
+    "cat": "repuestos",
+    "sub": "Llantas",
+    "spec": [
+      "corazas inova pro rin 20"
+    ],
+    "price": 1000000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/cfd8b3a5-4710-4315-9e56-28537420fd8a.jpg",
+      "assets/img/products/4bef93ea-0bdd-463a-bcbb-28585a90b12f.jpg",
+      "assets/img/products/e8c0c013-d393-4c2a-aacb-8a7114286d75.jpg"
+    ],
+    "published": true
   }
 ];
