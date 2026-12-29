@@ -5003,69 +5003,9 @@ window.STIKE_PRODUCTS = [
     "promo": false,
     "units": 1,
     "imgs": [
-      "assets/img/products/7aba61c9-224c-422d-bd01-ab7b5fce5939.jpg",
-      "assets/img/products/13ae9d32-7280-44c9-b464-a8bcf37cd4cb.jpg",
-      "assets/img/products/241e2ff8-9651-4313-a706-e75e38002288.jpg"
-    ],
-    "published": true
-  },
-  {
-    "slug": "coraza-innova-pro-big-slick",
-    "sku": "REP-INN-001",
-    "n": "Coraza Innova Pro The Big Slick 20x2.4",
-    "brand": "Innova",
-    "cat": "repuestos",
-    "sub": "Llantas",
-    "spec": [
-      "Referencia: IB-3009",
-      "Medida: 20 x 2.4\"",
-      "Construcción: 60 TPI",
-      "Presión máxima: 110 PSI",
-      "Uso: BMX, street y urbano"
-    ],
-    "price": 75000,
-    "promo": false,
-    "colors": [
-      {
-        "v": "Negro",
-        "u": 0
-      },
-      {
-        "v": "Café",
-        "u": 1
-      }
-    ],
-    "imgs": [
-      "assets/img/products/258e8a22-30dc-481c-aa91-6bd4a8000177.jpg",
-      "assets/img/products/06b7aa8e-f37f-4685-847f-79f89d4e17d5.jpg"
-    ],
-    "imgColorMap": {
-      "assets/img/products/258e8a22-30dc-481c-aa91-6bd4a8000177.jpg": "Negro",
-      "assets/img/products/06b7aa8e-f37f-4685-847f-79f89d4e17d5.jpg": "Café"
-    },
-    "published": true
-  },
-  {
-    "slug": "coraza-innova-pro-j-box-negra",
-    "sku": "REP-INN-002",
-    "n": "Coraza Innova Pro J-Box 20x2.2",
-    "brand": "Innova",
-    "cat": "repuestos",
-    "sub": "Llantas",
-    "spec": [
-      "Patrón: IB-2005 (Race)",
-      "Medida: 20 x 2.2\" (56-406)",
-      "Construcción: 60 TPI",
-      "Peso: 425 g",
-      "Presión: 60-110 PSI (4.2-7.8 bar)",
-      "Plegable",
-      "Color: Negro"
-    ],
-    "price": 65000,
-    "promo": false,
-    "units": 0,
-    "imgs": [
-      "assets/img/products/a563eea9-caab-4071-b3d9-3f9b311f464a.jpg"
+      "assets/img/products/b0c1a3c4-0a5f-4017-9ba4-810293415b2e.jpg",
+      "assets/img/products/0964a693-ce71-4fab-a17a-8718dcb62168.jpg",
+      "assets/img/products/abb25569-1d91-424d-9dee-878f77960cb7.jpg"
     ],
     "published": true,
     "combos": null
@@ -7928,9 +7868,8 @@ window.STIKE_PRODUCTS = [
     "sizeLabel": "Medida",
     "combos": null,
     "imgs": [
-      "assets/img/products/aadc8e15-a9fc-4b48-ad2f-cc7b796c819d.jpg",
-      "assets/img/products/d7eb2bdc-fe19-4853-b6c2-29602b781b4f.jpg",
-      "assets/img/products/3f22cfca-721f-4f30-8f35-21a0e9db9b9f.jpg"
+      "assets/img/products/fc557ff8-92e2-4011-87d6-f459f23c4ceb.jpg",
+      "assets/img/products/db90863e-1831-41a0-a43d-1645d04df26e.jpg"
     ],
     "published": true
   },
@@ -8977,28 +8916,6 @@ window.STIKE_PRODUCTS = [
     "published": true
   },
   {
-    "slug": "coraza-cult-fast-and-loose",
-    "sku": "REP-850-002",
-    "n": "CORAZA CULT FAST AND LOOSE",
-    "brand": "Cult",
-    "cat": "repuestos",
-    "sub": "Llantas",
-    "spec": [
-      "MEDIDA 20X 2.40",
-      "110 PSI"
-    ],
-    "price": 150000,
-    "promo": false,
-    "units": 5,
-    "combos": null,
-    "imgs": [
-      "assets/img/products/54a4e818-d76a-49d9-a494-d78ee28ac4ae.jpg",
-      "assets/img/products/69452fa7-b98c-413b-b5da-61d15f3b9864.jpg",
-      "assets/img/products/9defc40a-ccba-485c-af11-76e7f7a14bbd.jpg"
-    ],
-    "published": true
-  },
-  {
     "slug": "coraza-cult-dehart",
     "sku": "REP-850-003",
     "n": "CORAZA CULT DEHART ",
@@ -9508,14 +9425,14 @@ window.STIKE_PRODUCTS = [
   {
     "slug": "coraza-innova-pro-azul",
     "sku": "REP-INN-004",
-    "n": "CORAZA INNOVA PRO AZUL",
+    "n": "CORAZA INNOVA PRO AZUL 20x2.4",
     "brand": "Innova",
     "cat": "repuestos",
     "sub": "Llantas",
     "spec": [
       "corazas inova pro rin 20"
     ],
-    "price": 1000000,
+    "price": 75000,
     "promo": false,
     "units": 2,
     "combos": null,
@@ -9529,14 +9446,14 @@ window.STIKE_PRODUCTS = [
   {
     "slug": "coraza-innova-pro-cafe",
     "sku": "REP-INN-005",
-    "n": "CORAZA INNOVA PRO CAFE",
+    "n": "CORAZA INNOVA PRO CAFE 20x2.4",
     "brand": "Innova",
     "cat": "repuestos",
     "sub": "Llantas",
     "spec": [
       "corazas inova pro rin 20"
     ],
-    "price": 1000000,
+    "price": 75000,
     "promo": false,
     "units": 2,
     "combos": null,
@@ -9550,14 +9467,14 @@ window.STIKE_PRODUCTS = [
   {
     "slug": "coraza-innova-pro-gris",
     "sku": "REP-INN-006",
-    "n": "CORAZA INNOVA PRO GRIS",
+    "n": "CORAZA INNOVA PRO GRIS 20x2.4",
     "brand": "Innova",
     "cat": "repuestos",
     "sub": "Llantas",
     "spec": [
       "corazas inova pro rin 20"
     ],
-    "price": 10000000,
+    "price": 75000,
     "promo": false,
     "units": 2,
     "combos": null,
@@ -9571,14 +9488,14 @@ window.STIKE_PRODUCTS = [
   {
     "slug": "coraza-innova-j-box",
     "sku": "REP-INN-007",
-    "n": "CORAZA INNOVA J BOX",
+    "n": "CORAZA INNOVA J BOX 20x2.2",
     "brand": "Innova",
     "cat": "repuestos",
     "sub": "Llantas",
     "spec": [
       "corazas inova pro rin 20"
     ],
-    "price": 1000000,
+    "price": 65000,
     "promo": false,
     "units": 2,
     "combos": null,
@@ -9586,6 +9503,90 @@ window.STIKE_PRODUCTS = [
       "assets/img/products/cfd8b3a5-4710-4315-9e56-28537420fd8a.jpg",
       "assets/img/products/4bef93ea-0bdd-463a-bcbb-28585a90b12f.jpg",
       "assets/img/products/e8c0c013-d393-4c2a-aacb-8a7114286d75.jpg"
+    ],
+    "published": true
+  },
+  {
+    "slug": "coraza-cult-pool-fast",
+    "sku": "REP-850-009",
+    "n": "CORAZA CULT POOL FAST",
+    "brand": "Cult",
+    "cat": "repuestos",
+    "sub": "Llantas",
+    "spec": [
+      "corazas BSD pro rin 20"
+    ],
+    "price": 150000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/46faab02-a41c-4a54-b2f9-89470f3ecaa9.jpg",
+      "assets/img/products/15948185-3cb2-4e6a-8528-1ee36fa24941.jpg",
+      "assets/img/products/bc418f59-6b01-474a-b75a-a24d438fbcdd.jpg"
+    ],
+    "published": true
+  },
+  {
+    "slug": "coraza-cinema-nathan-williams-gris",
+    "sku": "REP-CIN-003",
+    "n": "CORAZA CINEMA NATHAN WILLIAMS GRIS",
+    "brand": "Cinema",
+    "cat": "repuestos",
+    "sub": "Llantas",
+    "spec": [
+      "coraza cinama nathan wiliams tin 20"
+    ],
+    "price": 150000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/8ebcd054-efca-4d1b-842d-156376555e68.jpg",
+      "assets/img/products/a32921ed-7ef6-4440-82a9-e109ae5d6dce.jpg",
+      "assets/img/products/0daa9986-5c43-45d8-8cb0-4c36da2ec1ea.jpg"
+    ],
+    "published": true
+  },
+  {
+    "slug": "coraza-optumus-color-roja",
+    "sku": "REP-OPT-006",
+    "n": "CORAZA OPTUMUS COLOR ROJA ",
+    "brand": "Optimus",
+    "cat": "repuestos",
+    "sub": "Llantas",
+    "spec": [
+      "Corazas optimus rin 20"
+    ],
+    "price": 1000000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/f5638905-de5c-418a-98ff-b83cc805bd9d.jpg",
+      "assets/img/products/09b089df-b651-4acb-b9fd-bd537ecd775b.jpg",
+      "assets/img/products/13c7c0df-f2f8-42eb-91ea-57ac2d5fbb78.jpg"
+    ],
+    "published": true
+  },
+  {
+    "slug": "coraza-optumus-negra",
+    "sku": "REP-OPT-007",
+    "n": "CORAZA OPTUMUS NEGRA",
+    "brand": "Optimus",
+    "cat": "repuestos",
+    "sub": "Llantas",
+    "spec": [
+      "Corazas optimus rin 20"
+    ],
+    "price": 1000000,
+    "promo": false,
+    "units": 2,
+    "combos": null,
+    "imgs": [
+      "assets/img/products/40b9928e-ada7-4249-93fd-1234324ccb6b.jpg",
+      "assets/img/products/a03e23b5-a835-4302-bef9-69efaf17b4ec.jpg",
+      "assets/img/products/7c15332b-e777-4156-a88b-74b5ff65f6bc.jpg"
     ],
     "published": true
   }

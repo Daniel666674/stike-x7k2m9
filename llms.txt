@@ -1,6 +1,6 @@
 # Stike Bike Shop
 
-> Tienda BMX en Bogotá: repuestos, protecciones, ropa y armado de BMX a la medida con asesoría de riders. Vendemos 306 productos de marcas como Fiend, Cult, Odyssey, Total BMX, Mutanty, Decaye, con envíos a toda Colombia y tienda física en Venecia, Bogotá.
+> Tienda BMX en Bogotá: repuestos, protecciones, ropa y armado de BMX a la medida con asesoría de riders. Vendemos 307 productos de marcas como Fiend, Cult, Odyssey, Total BMX, Mutanty, Decaye, con envíos a toda Colombia y tienda física en Venecia, Bogotá.
 
 ## Datos del negocio
 - Nombre: Stike Bike Shop (también "Stike")
@@ -35,7 +35,7 @@
 - [Manzana Delantera](https://stikebikeshop.com/categoria/manzana-delantera.html): 1 producto desde $95.000
 - [Manzana Trasera](https://stikebikeshop.com/categoria/manzana-trasera.html): 14 productos desde $25.000
 - [Rines](https://stikebikeshop.com/categoria/rines.html): 10 productos desde $14.000
-- [Llantas](https://stikebikeshop.com/categoria/llantas.html): 16 productos desde $12.000
+- [Llantas](https://stikebikeshop.com/categoria/llantas.html): 17 productos desde $12.000
 - [Pedales](https://stikebikeshop.com/categoria/pedales.html): 10 productos desde $73.000
 - [Sillas y Postes](https://stikebikeshop.com/categoria/sillas-y-postes.html): 19 productos desde $45.000
 - [Grips](https://stikebikeshop.com/categoria/grips.html): 9 productos desde $20.000
@@ -60,7 +60,7 @@
 - [Animal](https://stikebikeshop.com/marca/animal.html): 5 productos
 - [Brainstorm](https://stikebikeshop.com/marca/brainstorm.html): 4 productos
 - [BSD](https://stikebikeshop.com/marca/bsd.html): 3 productos
-- [Cinema](https://stikebikeshop.com/marca/cinema.html): 4 productos
+- [Cinema](https://stikebikeshop.com/marca/cinema.html): 5 productos
 - [Colony](https://stikebikeshop.com/marca/colony.html): 2 productos
 - [Cult](https://stikebikeshop.com/marca/cult.html): 17 productos
 - [Decaye](https://stikebikeshop.com/marca/decaye.html): 11 productos
@@ -74,14 +74,14 @@
 - [Freaak](https://stikebikeshop.com/marca/freaak.html): 8 productos
 - [GW](https://stikebikeshop.com/marca/gw.html): 3 productos
 - [Helio Brand](https://stikebikeshop.com/marca/helio-brand.html): 3 productos
-- [Innova](https://stikebikeshop.com/marca/innova.html): 7 productos
+- [Innova](https://stikebikeshop.com/marca/innova.html): 5 productos
 - [Kink](https://stikebikeshop.com/marca/kink.html): 5 productos
 - [Merritt](https://stikebikeshop.com/marca/merritt.html): 4 productos
 - [Mutanty](https://stikebikeshop.com/marca/mutanty.html): 13 productos
 - [Nike](https://stikebikeshop.com/marca/nike.html): 3 productos
 - [ODI](https://stikebikeshop.com/marca/odi.html): 2 productos
 - [Odyssey](https://stikebikeshop.com/marca/odyssey.html): 16 productos
-- [Optimus](https://stikebikeshop.com/marca/optimus.html): 3 productos
+- [Optimus](https://stikebikeshop.com/marca/optimus.html): 5 productos
 - [Primitive](https://stikebikeshop.com/marca/primitive.html): 8 productos
 - [Primo](https://stikebikeshop.com/marca/primo.html): 6 productos
 - [Profile](https://stikebikeshop.com/marca/profile.html): 2 productos

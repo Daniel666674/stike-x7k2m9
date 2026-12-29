@@ -231,19 +231,20 @@
 - [Neumático Kenda Negro](https://stikebikeshop.com/producto/neumatico-kenda-negro.html) — Kenda; $12.000; agotado por ahora
 - [Coraza Cult Vans Wafflecup BMX](https://stikebikeshop.com/producto/coraza-cult-vans-wafflecup-bmx-negra.html) — Cult; $180.000; agotado por ahora
 - [Coraza Demolition Hammerhead-S](https://stikebikeshop.com/producto/coraza-demolition-hammerhead-s-negra.html) — Demolition; $160.000; disponible
-- [Coraza Innova Pro The Big Slick 20x2.4](https://stikebikeshop.com/producto/coraza-innova-pro-big-slick.html) — Innova; $75.000; disponible; colores: Negro, Café
-- [Coraza Innova Pro J-Box 20x2.2](https://stikebikeshop.com/producto/coraza-innova-pro-j-box-negra.html) — Innova; $65.000; agotado por ahora
 - [Coraza Innova Militar Camuflada 26x2.2](https://stikebikeshop.com/producto/coraza-innova-militar-camuflada.html) — Innova; $75.000; disponible
 - [Coraza Merritt Phantom 2.50 (Par)](https://stikebikeshop.com/producto/coraza-merritt-phantom-negra-par.html) — Merritt; $150.000; disponible
 - [Coraza Mutanty Azul 20x2.40](https://stikebikeshop.com/producto/coraza-mutanty-azul.html) — Mutanty; $95.000; agotado por ahora
 - [CORAZA ODYSSEY BROC ](https://stikebikeshop.com/producto/coraza-odyssey-broc.html) — Odyssey; $150.000; disponible
 - [CORAZA ODYSSEY PATH PRO](https://stikebikeshop.com/producto/coraza-odyssey-path-pro.html) — Odyssey; $140.000; disponible; medida: 2.40, 2.25
-- [CORAZA CULT FAST AND LOOSE](https://stikebikeshop.com/producto/coraza-cult-fast-and-loose.html) — Cult; $150.000; disponible
 - [CORAZA CULT DEHART ](https://stikebikeshop.com/producto/coraza-cult-dehart.html) — Cult; $150.000; disponible
-- [CORAZA INNOVA PRO AZUL](https://stikebikeshop.com/producto/coraza-innova-pro-azul.html) — Innova; $1.000.000; disponible
-- [CORAZA INNOVA PRO CAFE](https://stikebikeshop.com/producto/coraza-innova-pro-cafe.html) — Innova; $1.000.000; disponible
-- [CORAZA INNOVA PRO GRIS](https://stikebikeshop.com/producto/coraza-innova-pro-gris.html) — Innova; $10.000.000; disponible
-- [CORAZA INNOVA J BOX](https://stikebikeshop.com/producto/coraza-innova-j-box.html) — Innova; $1.000.000; disponible
+- [CORAZA INNOVA PRO AZUL 20x2.4](https://stikebikeshop.com/producto/coraza-innova-pro-azul.html) — Innova; $75.000; disponible
+- [CORAZA INNOVA PRO CAFE 20x2.4](https://stikebikeshop.com/producto/coraza-innova-pro-cafe.html) — Innova; $75.000; disponible
+- [CORAZA INNOVA PRO GRIS 20x2.4](https://stikebikeshop.com/producto/coraza-innova-pro-gris.html) — Innova; $75.000; disponible
+- [CORAZA INNOVA J BOX 20x2.2](https://stikebikeshop.com/producto/coraza-innova-j-box.html) — Innova; $65.000; disponible
+- [CORAZA CULT POOL FAST](https://stikebikeshop.com/producto/coraza-cult-pool-fast.html) — Cult; $150.000; disponible
+- [CORAZA CINEMA NATHAN WILLIAMS GRIS](https://stikebikeshop.com/producto/coraza-cinema-nathan-williams-gris.html) — Cinema; $150.000; disponible
+- [CORAZA OPTUMUS COLOR ROJA ](https://stikebikeshop.com/producto/coraza-optumus-color-roja.html) — Optimus; $1.000.000; disponible
+- [CORAZA OPTUMUS NEGRA](https://stikebikeshop.com/producto/coraza-optumus-negra.html) — Optimus; $1.000.000; disponible
 
 ### Otros
 - [Manzana trasera cassete GW](https://stikebikeshop.com/producto/manzana-trasera-cassete-gw.html) — GW; $130.000; disponible
