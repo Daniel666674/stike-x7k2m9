@@ -5625,5 +5625,18 @@
     "offCatalog": true,
     "invoice": 3817,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-30T20:14:57.134Z",
+    "slug": "fuera-de-catalogo",
+    "name": "PEDALES ODYSSEY PRO NEGROS",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 80000,
+    "total": 80000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
