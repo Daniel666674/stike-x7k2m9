@@ -5181,5 +5181,18 @@
     "offCatalog": true,
     "invoice": 3816,
     "payment": "Efectivo"
+  },
+  {
+    "ts": "2026-12-30T16:13:52.698Z",
+    "slug": "fuera-de-catalogo",
+    "name": "TENNIS NUCLEO X MUTANTY NEGRO / BLANCO TALLA 40",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 150000,
+    "total": 150000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
