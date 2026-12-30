@@ -5428,5 +5428,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T16:23:21.984Z",
+    "slug": "fuera-de-catalogo",
+    "name": "BICICLETA CLAVIR GRIS CON NEGRO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 800000,
+    "total": 800000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
