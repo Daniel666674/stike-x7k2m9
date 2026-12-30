@@ -5584,5 +5584,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T16:28:07.581Z",
+    "slug": "fuera-de-catalogo",
+    "name": "NEUMATICO KENDA 2.40",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 12000,
+    "total": 12000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
