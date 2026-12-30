@@ -5389,5 +5389,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T16:21:41.095Z",
+    "slug": "fuera-de-catalogo",
+    "name": "TENIS FADE EDGE AZULES VERDE BLANCO TALLA 40",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 170000,
+    "total": 170000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
