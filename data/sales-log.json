@@ -5207,5 +5207,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T16:15:38.913Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GORRA COLOMBO NEGRA / VERDE",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 75000,
+    "total": 75000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
