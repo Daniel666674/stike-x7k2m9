@@ -5350,5 +5350,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T16:20:27.284Z",
+    "slug": "fuera-de-catalogo",
+    "name": "TIMON MONTEREY",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 70000,
+    "total": 70000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
