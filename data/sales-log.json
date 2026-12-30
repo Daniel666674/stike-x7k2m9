@@ -5324,5 +5324,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T16:19:44.232Z",
+    "slug": "fuera-de-catalogo",
+    "name": "RIN CULT MARCH V2 NEGRO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 280000,
+    "total": 280000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
