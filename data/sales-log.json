@@ -5298,5 +5298,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T16:18:57.999Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CAMISETA MARCA BSD VERDE CLARO TALLA M",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 40000,
+    "total": 40000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
