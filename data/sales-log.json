@@ -5651,5 +5651,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T20:21:41.322Z",
+    "slug": "fuera-de-catalogo",
+    "name": "RODAMIENTOS MID 22 MM",
+    "size": null,
+    "color": null,
+    "qty": 2,
+    "unitPrice": 25000,
+    "total": 50000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
