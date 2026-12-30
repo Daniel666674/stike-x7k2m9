@@ -5703,5 +5703,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T23:37:30.285Z",
+    "slug": "fuera-de-catalogo",
+    "name": "AROS CULT",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 760000,
+    "total": 760000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
