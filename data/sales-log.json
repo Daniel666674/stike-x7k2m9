@@ -5480,5 +5480,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T16:25:24.759Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CORAZAS CINEMA WILLIAM",
+    "size": null,
+    "color": null,
+    "qty": 2,
+    "unitPrice": 120000,
+    "total": 240000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
