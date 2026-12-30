@@ -5337,5 +5337,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T16:20:02.466Z",
+    "slug": "fuera-de-catalogo",
+    "name": "TIMON FIEND REYNOLS NEGRO 9",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 360000,
+    "total": 360000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
