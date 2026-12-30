@@ -5166,5 +5166,20 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T16:13:10.524Z",
+    "slug": "fuera-de-catalogo",
+    "name": "JERSY ALPINESTAR NEGRO TALLA M",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 60000,
+    "total": 60000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true,
+    "invoice": 3816,
+    "payment": "Efectivo"
   }
 ]
