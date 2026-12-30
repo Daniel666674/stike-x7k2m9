@@ -7853,7 +7853,7 @@ window.STIKE_PRODUCTS = [
       "REFERNCIA : PATH PRO",
       "65 PSI MAX"
     ],
-    "price": 140000,
+    "price": 150000,
     "promo": false,
     "sizes": [
       {
@@ -9537,7 +9537,7 @@ window.STIKE_PRODUCTS = [
     "spec": [
       "coraza cinama nathan wiliams tin 20"
     ],
-    "price": 150000,
+    "price": 120000,
     "promo": false,
     "units": 2,
     "combos": null,
@@ -9558,7 +9558,7 @@ window.STIKE_PRODUCTS = [
     "spec": [
       "Corazas optimus rin 20"
     ],
-    "price": 1000000,
+    "price": 35000,
     "promo": false,
     "units": 2,
     "combos": null,
@@ -9579,7 +9579,7 @@ window.STIKE_PRODUCTS = [
     "spec": [
       "Corazas optimus rin 20"
     ],
-    "price": 1000000,
+    "price": 35000,
     "promo": false,
     "units": 2,
     "combos": null,
@@ -9600,7 +9600,7 @@ window.STIKE_PRODUCTS = [
     "spec": [
       "Corazas BSD rin 20"
     ],
-    "price": 1000000,
+    "price": 170000,
     "promo": false,
     "units": 2,
     "combos": null,
@@ -9621,7 +9621,7 @@ window.STIKE_PRODUCTS = [
     "spec": [
       "Corazas BSD rin 20"
     ],
-    "price": 1000000,
+    "price": 170000,
     "promo": false,
     "units": 2,
     "combos": null,
