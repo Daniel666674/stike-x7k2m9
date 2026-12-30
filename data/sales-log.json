@@ -5402,5 +5402,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T16:22:06.591Z",
+    "slug": "fuera-de-catalogo",
+    "name": "PLATO GW NEGRO",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 50000,
+    "total": 50000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
