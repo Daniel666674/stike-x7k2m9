@@ -5415,5 +5415,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T16:22:40.583Z",
+    "slug": "fuera-de-catalogo",
+    "name": "CANILLERA R2",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 85000,
+    "total": 85000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
