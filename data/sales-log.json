@@ -5246,5 +5246,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T16:17:13.700Z",
+    "slug": "fuera-de-catalogo",
+    "name": "GRIPS ONTRAIL COLORES",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 20000,
+    "total": 20000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
