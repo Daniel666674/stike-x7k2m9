@@ -5259,5 +5259,18 @@
     "admin": "kevinarevalo1996@gmail.com",
     "source": "tienda",
     "offCatalog": true
+  },
+  {
+    "ts": "2026-12-30T16:17:31.146Z",
+    "slug": "fuera-de-catalogo",
+    "name": "TENNIS FADE EDGE AZUL / BLANCO 39",
+    "size": null,
+    "color": null,
+    "qty": 1,
+    "unitPrice": 170000,
+    "total": 170000,
+    "admin": "kevinarevalo1996@gmail.com",
+    "source": "tienda",
+    "offCatalog": true
   }
 ]
